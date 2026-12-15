@@ -23,6 +23,30 @@
     localStorage.setItem(LS_CONTENT, JSON.stringify(state));
   }
 
+  function ar2en(s){ return String(s).replace(/[\u0660-\u0669]/g, function(c){ return String(c.charCodeAt(0)-0x0660); }); }
+
+  function toISO(v) {
+    v = ar2en(String(v || "")).trim();
+    if (!v) return "";
+    var m = v.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+    if (m) return m[1] + "-" + String(+m[2]).padStart(2, "0") + "-" + String(+m[3]).padStart(2, "0");
+    m = v.match(/^(\d{1,2})[\/\-.]{1}(\d{1,2})[\/\-.]{1}(\d{4})$/);
+    if (m) {
+      var d = +m[1], mo = +m[2], y = +m[3];
+      if (d >= 1 && d <= 31 && mo >= 1 && mo <= 12) {
+        return y + "-" + String(mo).padStart(2, "0") + "-" + String(d).padStart(2, "0");
+      }
+    }
+    return "";
+  }
+
+  function fromISO(iso) {
+    if (!iso) return "";
+    var p = String(iso).split("-");
+    if (p.length !== 3) return iso;
+    return p[2] + "/" + p[1] + "/" + p[0];
+  }
+
   function flash(el, text, ok) {
     el.textContent = text;
     el.className = "msg " + (ok ? "ok" : "err");
@@ -121,7 +145,7 @@
   function fillForm(n) {
     $("nId").value = n ? n.id : "";
     $("nTitle").value = n ? n.title : "";
-    $("nDate").value = n ? n.date : "";
+    $("nDate").value = n ? fromISO(n.date) : "";
     $("nBody").value = n ? (n.body || []).join("\n") : "";
     $("nImg").value = n && n.images && n.images.length ? n.images[0] : "";
     $("nTitle").focus();
@@ -183,12 +207,13 @@
       var item = {
         id: id || ("n" + Date.now().toString(36)),
         title: $("nTitle").value.trim(),
-        date: $("nDate").value,
+        date: toISO($("nDate").value),
         body: $("nBody").value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean),
         images: $("nImg").value.trim() ? [$("nImg").value.trim()] : [],
         source: "site"
       };
       if (!item.title) return;
+      if ($("nDate").value.trim() && !item.date) return flash($("newsMsg"), "التاريخ مش مفهوم — اكتبه زي 15/12/2026.", false);
       var idx = state.news.findIndex(function (x) { return x.id === item.id; });
       if (idx > -1) state.news[idx] = item; else state.news.unshift(item);
       state.news.sort(function (a, b) { return (b.date || "").localeCompare(a.date || ""); });
