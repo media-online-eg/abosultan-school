@@ -98,30 +98,31 @@ a:hover{color:var(--brass)}
 @media (prefers-reduced-motion:reduce){.ticker-track{animation:none;overflow-x:auto}}
 
 /* ===== hero ===== */
-.hero{position:relative;background:var(--sand);border-bottom:1px solid var(--line);overflow:hidden}
+.hero{position:relative;background:var(--navy);border-bottom:1px solid var(--line);overflow:hidden;isolation:isolate}
 .hero:before{
-  content:"";position:absolute;inset:0;
-  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><g fill='none' stroke='%23c9a86a' stroke-opacity='0.28' stroke-width='1'><path d='M60 6 108 33v54L60 114 12 87V33z'/><path d='M60 26 90 43v34L60 94 30 77V43z'/></g></svg>");
-  background-size:120px 120px;opacity:.55;pointer-events:none
+  content:"";position:absolute;inset:0;z-index:-2;
+  background-image:url("assets/hero-school.jpg");
+  background-size:cover;background-position:center 34%;background-repeat:no-repeat
 }
-.hero .wrap{position:relative;z-index:1;padding-top:66px;padding-bottom:60px;text-align:center}
-.hero .eyebrow{
-  margin:0 0 18px;font-size:13px;letter-spacing:.22em;color:var(--brass);font-weight:600
+.hero:after{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(100deg,rgba(10,26,36,.95) 0%,rgba(14,34,46,.86) 42%,rgba(21,48,63,.62) 100%)
 }
+.hero .wrap{position:relative;z-index:1;padding-top:84px;padding-bottom:72px;text-align:center}
+.hero .eyebrow{margin:0 0 18px;font-size:13px;letter-spacing:.22em;color:var(--brass-2);font-weight:600}
 .hero h2{
-  font-family:var(--serif);font-weight:700;font-size:44px;line-height:1.5;margin:0 auto 18px;
-  max-width:860px;color:var(--navy)
+  font-family:var(--serif);font-weight:700;font-size:46px;line-height:1.5;margin:0 auto 18px;
+  max-width:880px;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.28)
 }
-.hero .subtitle{margin:0 auto 30px;max-width:680px;color:var(--ink-soft);font-size:18px}
-.hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:44px}
-.facts{
-  display:flex;justify-content:center;gap:0;flex-wrap:wrap;
-  border-top:1px solid var(--line-2);max-width:820px;margin:0 auto
-}
+.hero .subtitle{margin:0 auto 32px;max-width:700px;color:#ece5d6;font-size:18px;text-shadow:0 1px 12px rgba(0,0,0,.30)}
+.hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:46px}
+.hero .cta .btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.75)}
+.hero .cta .btn.line:hover{background:rgba(255,255,255,.14);color:#fff;border-color:#fff}
+.facts{display:flex;justify-content:center;gap:0;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.28);max-width:820px;margin:0 auto}
 .fact{padding:20px 30px;text-align:center;flex:1 1 180px}
-.fact + .fact{border-inline-start:1px solid var(--line-2)}
-.fact b{display:block;font-family:var(--serif);font-size:34px;line-height:1.2;color:var(--navy)}
-.fact span{font-size:13.5px;color:var(--muted);letter-spacing:.03em;display:block;margin-top:4px}
+.fact + .fact{border-inline-start:1px solid rgba(255,255,255,.22)}
+.fact b{display:block;font-family:var(--serif);font-size:34px;line-height:1.2;color:#fff}
+.fact span{font-size:13.5px;color:#dcd4c2;letter-spacing:.03em;display:block;margin-top:4px}
 
 /* ===== sections ===== */
 .view{padding:0}
@@ -143,6 +144,9 @@ a:hover{color:var(--brass)}
 .card h3{font-family:var(--serif);font-size:22px;margin:0 0 10px;color:var(--navy)}
 .card p{margin:0 0 10px;color:var(--ink-soft)}
 .card p:last-child{margin-bottom:0}
+.photo-band{margin:30px 0 0;border:1px solid var(--line);background:#fff;padding:10px}
+.photo-band img{width:100%;height:auto;display:block}
+.photo-band figcaption{font-size:14px;color:var(--muted);padding:10px 4px 2px;text-align:center}
 .note{background:var(--sand);border:1px solid var(--line);border-inline-start:3px solid var(--brass);padding:14px 18px;color:var(--ink-soft);font-size:15.5px;margin:0}
 ul.clean{margin:0;padding-inline-start:20px}
 ul.clean li{margin:9px 0;color:var(--ink-soft)}
@@ -277,7 +281,8 @@ img.thumb-sm{width:76px;height:56px;object-fit:cover;border:1px solid var(--line
   .emblem{width:64px;height:64px}
   .brand h1{font-size:27px}
   .brand .sub{font-size:13.5px;letter-spacing:.1em}
-  .hero .wrap{padding-top:44px;padding-bottom:40px}
+  .hero .wrap{padding-top:52px;padding-bottom:44px}
+  .hero:before{background-position:center 40%}
   .hero h2{font-size:30px;line-height:1.55}
   .hero .subtitle{font-size:16.5px}
   .sec{padding:48px 0}
