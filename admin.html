@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة التحكم — مدرسة أبو سلطان النموذجية المشتركة</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#15303f">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="admin-body">
+
+<header class="admin-head">
+  <div class="wrap">
+    <h1>لوحة تحكم موقع المدرسة</h1>
+    <span class="spacer"></span>
+    <a class="btn line small" href="index.html" style="color:#fff;border-color:#c9a86a">عرض الموقع</a>
+    <button class="btn small" id="logoutBtn" hidden>خروج</button>
+  </div>
+</header>
+
+<main class="wrap" style="padding-top:24px;padding-bottom:60px">
+
+  <!-- بوابة الدخول -->
+  <section id="gate" class="gate" hidden>
+    <h2 id="gateTitle">الدخول إلى لوحة التحكم</h2>
+    <p id="gateHint">أدخل كلمة السر للمتابعة.</p>
+    <form id="gateForm">
+      <div class="field"><label for="pw1">كلمة السر</label><input id="pw1" type="password" autocomplete="new-password" required></div>
+      <div class="field" id="pw2Wrap" hidden><label for="pw2">تأكيد كلمة السر</label><input id="pw2" type="password" autocomplete="new-password"></div>
+      <button class="btn" type="submit" id="gateSubmit">دخول</button>
+      <p class="msg err" id="gateMsg" hidden></p>
+    </form>
+  </section>
+
+  <!-- التطبيق -->
+  <section id="app" hidden>
+    <div class="preview-banner">
+      وضع المعاينة: التعديلات تُحفظ على هذا الجهاز فقط، وتظهر في الموقع على نفس المتصفح.
+      لما يتم ربط الموقع بالنشر الحقيقي، نفس الأزرار هتكتب على الموقع وعلى بلوجر.
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="news" aria-selected="true">الأخبار</button>
+      <button role="tab" data-tab="pages" aria-selected="false">نصوص الصفحات</button>
+      <button role="tab" data-tab="media" aria-selected="false">الصور</button>
+      <button role="tab" data-tab="settings" aria-selected="false">الإعدادات</button>
+    </div>
+
+    <!-- الأخبار -->
+    <div class="panel" id="tab-news">
+      <h2 style="font-family:var(--serif);margin-top:0">إضافة خبر أو تعديله</h2>
+      <form id="newsForm" class="grid" style="gap:14px">
+        <input type="hidden" id="nId">
+        <div class="field"><label for="nTitle">عنوان الخبر</label><input id="nTitle" required></div>
+        <div class="field"><label for="nDate">التاريخ</label><input id="nDate" type="date"></div>
+        <div class="field"><label for="nBody">نص الخبر (كل فقرة في سطر منفصل)</label><textarea id="nBody"></textarea></div>
+        <div class="field"><label for="nImg">رابط صورة (اختياري)</label><input id="nImg" placeholder="https://..."></div>
+        <div class="admin-actions">
+          <button class="btn" type="submit">حفظ الخبر</button>
+          <button class="btn line" type="button" id="nReset">خبر جديد</button>
+        </div>
+        <p class="msg ok" id="newsMsg" hidden></p>
+      </form>
+      <hr style="border:0;border-top:1px solid var(--line);margin:24px 0">
+      <h2 style="font-family:var(--serif);margin-top:0">الأخبار المنشورة</h2>
+      <div class="admin-list" id="newsList"></div>
+    </div>
+
+    <!-- نصوص الصفحات -->
+    <div class="panel" id="tab-pages" hidden>
+      <h2 style="font-family:var(--serif);margin-top:0">نصوص الصفحات</h2>
+      <div class="grid" style="gap:14px">
+        <div class="field"><label for="pWelcome">نص الترحيب (الرئيسية)</label><textarea id="pWelcome"></textarea></div>
+        <div class="field"><label for="pVision">الرؤية</label><input id="pVision"></div>
+        <div class="field"><label for="pAddress">عنوان المدرسة</label><input id="pAddress"></div>
+        <div class="field"><label for="pPhone">هاتف المدرسة</label><input id="pPhone"></div>
+        <div class="admin-actions"><button class="btn" id="savePages" type="button">حفظ النصوص</button></div>
+        <p class="msg ok" id="pagesMsg" hidden></p>
+      </div>
+    </div>
+
+    <!-- الصور -->
+    <div class="panel" id="tab-media" hidden>
+      <h2 style="font-family:var(--serif);margin-top:0">رفع صورة</h2>
+      <p class="hint">في المعاينة بتتخزن على الجهاز. بعد ربط النشر الحقيقي هترتفع على الاستضافة تلقائيًا.</p>
+      <input type="file" id="imgFile" accept="image/*">
+      <div class="admin-list" id="mediaList" style="margin-top:16px"></div>
+    </div>
+
+    <!-- الإعدادات -->
+    <div class="panel" id="tab-settings" hidden>
+      <h2 style="font-family:var(--serif);margin-top:0">تغيير كلمة السر</h2>
+      <form id="pwForm" class="form-row">
+        <div class="field"><label for="pwOld">كلمة السر الحالية</label><input id="pwOld" type="password" required></div>
+        <div class="field"><label for="pwNew">كلمة السر الجديدة</label><input id="pwNew" type="password" required></div>
+        <button class="btn" type="submit">تغيير</button>
+      </form>
+      <p class="msg ok" id="pwMsg" hidden></p>
+
+      <hr style="border:0;border-top:1px solid var(--line);margin:26px 0">
+      <h2 style="font-family:var(--serif)">نسخة المحتوى</h2>
+      <p class="hint">تنزيل ملف المحتوى (content.json) أو استعادته.</p>
+      <div class="admin-actions">
+        <button class="btn line" id="exportBtn" type="button">تنزيل content.json</button>
+        <label class="btn line" style="cursor:pointer">استعادة ملف<input type="file" id="importFile" accept="application/json" hidden></label>
+        <button class="btn danger" id="resetBtn" type="button">حذف تعديلات المعاينة</button>
+      </div>
+      <p class="msg ok" id="setMsg" hidden></p>
+    </div>
+  </section>
+</main>
+
+<script src="assets/admin.js"></script>
+</body>
+</html>
