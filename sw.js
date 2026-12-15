@@ -1,5 +1,5 @@
 /* مدرسة أبو سلطان النموذجية المشتركة — service worker (نسخة المعاينة) */
-const CACHE = "abosultan-v1";
+const CACHE = "abosultan-v2";
 const SHELL = [
   "./",
   "./index.html",
@@ -7,6 +7,8 @@ const SHELL = [
   "./assets/app.js",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
+  "./icons/school-logo.png",
+  "./icons/favicon-48.png",
   "./icons/icon-512.png",
   "./icons/icon-maskable-512.png"
 ];
