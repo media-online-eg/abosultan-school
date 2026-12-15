@@ -1,5 +1,5 @@
 /* مدرسة أبو سلطان النموذجية المشتركة — service worker (نسخة المعاينة) */
-const CACHE = "abosultan-v12";
+const CACHE = "abosultan-v16";
 const SHELL = [
   "./",
   "./index.html",
