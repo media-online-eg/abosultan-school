@@ -48,7 +48,7 @@
       var th = el("div", "thumb");
       var img = el("img");
       img.src = item.images[0];
-      img.alt = "";
+      img.alt = item.title ? ("صورة خبر: " + item.title) : "صورة الخبر";
       img.loading = "lazy";
       img.referrerPolicy = "no-referrer";
       th.appendChild(img);
@@ -112,6 +112,7 @@
       { t: "الأخبار", href: "#news", icon: "news", n: news, unit: "خبرًا" },
       { t: "نتائج الامتحانات", href: "#results", icon: "results", n: 0, unit: "لم تُنشر بعد" },
       { t: "لوحة الشرف", href: "#honors", icon: "honors", n: honors, unit: "مكرمًا" },
+      { t: "ذوو الهمم", href: "#inclusion", icon: "vision", n: null, unit: "رعاية ووصول شامل" },
       { t: "تواصل معنا", href: "#contact", icon: "contact", n: null, unit: "العنوان والهاتف" }
     ];
     host.innerHTML = "";
@@ -248,7 +249,7 @@
       var ph = el("div", "photos");
       item.images.forEach(function (src) {
         var img = el("img");
-        img.src = src; img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
+        img.src = src; img.alt = item.title ? ("صورة من خبر: " + item.title) : "صورة من الخبر"; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
         ph.appendChild(img);
       });
       art.appendChild(ph);
@@ -265,11 +266,11 @@
   }
 
   /* ===== router ===== */
-  var VIEWS = ["home","about","vision","stages","act","news","article","results","honors","contact","quality"];
+  var VIEWS = ["home","about","vision","stages","act","news","article","results","honors","inclusion","contact","quality"];
   var TITLES = {
     home: "الرئيسية", about: "عن المدرسة", vision: "الرؤية والرسالة", stages: "المراحل الدراسية",
     act: "الأنشطة والفعاليات", news: "الأخبار", article: "خبر", results: "نتائج الامتحانات",
-    honors: "لوحة الشرف", contact: "تواصل معنا", quality: "فريق الجودة"
+    honors: "لوحة الشرف", inclusion: "ذوو الهمم", contact: "تواصل معنا", quality: "فريق الجودة"
   };
 
   function route(data) {
