@@ -86,12 +86,12 @@ a:hover{color:var(--brass)}
   display:flex;align-items:center;padding:0 20px;white-space:nowrap;flex:0 0 auto
 }
 .ticker-view{overflow:hidden;flex:1;display:flex;align-items:center}
-.ticker-track{display:flex;gap:56px;white-space:nowrap;padding:11px 0;animation:scroll-rtl 70s linear infinite}
+.ticker-track{display:flex;gap:56px;white-space:nowrap;padding:11px 0;width:max-content;animation:scroll-rtl 80s linear infinite}
 .ticker:hover .ticker-track{animation-play-state:paused}
 .ticker-track a{color:var(--ink-soft);font-size:14.5px;border:0;text-decoration:none}
 .ticker-track a:hover{color:var(--brass)}
 .ticker-track .sep{color:var(--brass-2);font-size:11px}
-@keyframes scroll-rtl{from{transform:translateX(-100%)}to{transform:translateX(0)}}
+@keyframes scroll-rtl{from{transform:translateX(0)}to{transform:translateX(50%)}}
 @media (prefers-reduced-motion:reduce){.ticker-track{animation:none;overflow-x:auto}}
 
 /* ===== hero ===== */
@@ -150,7 +150,7 @@ dl.kv dd{margin:0;color:var(--ink-soft);font-size:15.5px}
 /* quick links */
 .ql{display:block;background:#fff;border:1px solid var(--line);border-top:3px solid var(--brass);padding:26px 24px;text-decoration:none;color:inherit;transition:border-color .18s ease,transform .18s ease}
 .ql:hover{border-color:var(--line-2);border-top-color:var(--navy);transform:translateY(-2px)}
-.ql .ico{font-size:24px;margin-bottom:12px;display:block}
+.ql h3:before{content:"◆";color:var(--brass);font-size:11px;vertical-align:middle;margin-inline-end:8px}
 .ql h3{font-family:var(--serif);font-size:21px;margin:0 0 6px;color:var(--navy)}
 .ql p{margin:0;color:var(--muted);font-size:15.5px}
 
