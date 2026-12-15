@@ -1,0 +1,24 @@
+{
+  "name": "مدرسة أبو سلطان النموذجية المشتركة",
+  "short_name": "أبو سلطان النموذجية",
+  "description": "الموقع الرسمي لمدرسة أبو سلطان النموذجية المشتركة — إدارة فايد التعليمية، الإسماعيلية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#fdfcf9",
+  "theme_color": "#15303f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "الأخبار", "url": "./index.html#news" },
+    { "name": "تواصل معنا", "url": "./index.html#contact" },
+    { "name": "لوحة التحكم", "url": "./admin.html" }
+  ]
+}
