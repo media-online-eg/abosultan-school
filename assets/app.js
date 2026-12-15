@@ -254,9 +254,13 @@
         e.preventDefault();
         var out = document.getElementById("resOut");
         out.innerHTML = "";
+        var grade = document.getElementById("rfGrade").value;
+        var seat = document.getElementById("rfSeat").value.trim();
         var box = el("p", "note");
-        box.textContent = "لا توجد نتائج منشورة بعد. تُضاف النتائج هنا فور اعتمادها من إدارة المدرسة.";
+        box.textContent = "الصف: " + grade + " — رقم الجلوس: " + arDigits(seat) + ". لا توجد نتائج منشورة بعد؛ تُضاف هنا فور اعتمادها من إدارة المدرسة.";
         out.appendChild(box);
+        var terms = document.getElementById("termsBox");
+        if (terms) terms.style.display = "grid";
       });
     }
     var qf = document.getElementById("qForm");
