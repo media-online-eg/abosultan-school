@@ -92,6 +92,7 @@
     quality:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 7h6l2 2h10v10H3z"/><path d="M3 7V5h5l2 2"/></svg>',
     results:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M7 3h10v18H7z"/><path d="M9.5 8h5M9.5 12h5M9.5 16h3"/></svg>',
     about:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><circle cx="12" cy="8" r="0.8" fill="currentColor" stroke="none"/></svg>',
+    vision:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.6"/></svg>',
     contact:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>'
   };
 
@@ -104,14 +105,15 @@
     var honors = ((getPath(data, "honors.teachers") || []).length + (getPath(data, "honors.students") || []).length);
     var qfiles = (getPath(data, "quality.files") || []).length;
     var items = [
-      { t: "الأخبار", href: "#news", icon: "news", n: news, unit: news === 1 ? "خبر" : "خبرًا" },
-      { t: "الأنشطة والفعاليات", href: "#act", icon: "act", n: acts, unit: acts === 1 ? "فعالية" : "فعالية" },
+      { t: "عن المدرسة", href: "#about", icon: "about", n: null, unit: "البطاقة والقيادات" },
+      { t: "الرؤية والرسالة", href: "#vision", icon: "vision", n: null, unit: "ما نسعى إليه" },
       { t: "المراحل الدراسية", href: "#stages", icon: "stages", n: stages, unit: "مرحلة" },
-      { t: "لوحة الشرف", href: "#honors", icon: "honors", n: honors, unit: "مكرمًا" },
-      { t: "ملفات الجودة", href: "#quality", icon: "quality", n: qfiles, unit: "ملفًا" },
+      { t: "الأنشطة والفعاليات", href: "#act", icon: "act", n: acts, unit: "فعالية" },
+      { t: "الأخبار", href: "#news", icon: "news", n: news, unit: "خبرًا" },
       { t: "نتائج الامتحانات", href: "#results", icon: "results", n: 0, unit: "لم تُنشر بعد" },
-      { t: "عن المدرسة", href: "#about", icon: "about", n: null, unit: "الرؤية والرسالة والبطاقة" },
-      { t: "تواصل معنا", href: "#contact", icon: "contact", n: null, unit: "العنوان والهاتف" }
+      { t: "لوحة الشرف", href: "#honors", icon: "honors", n: honors, unit: "مكرمًا" },
+      { t: "تواصل معنا", href: "#contact", icon: "contact", n: null, unit: "العنوان والهاتف" },
+      { t: "فريق الجودة", href: "#quality", icon: "quality", n: qfiles, unit: "ملفًا" }
     ];
     host.innerHTML = "";
     items.forEach(function (it) {
