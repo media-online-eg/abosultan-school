@@ -226,7 +226,9 @@ footer.site-foot p{margin:0;font-size:14.5px}
 .admin-actions{display:flex;gap:8px;flex-wrap:wrap}
 .danger{background:#8f2b2b;border-color:#8f2b2b}
 .danger:hover{background:#732020;border-color:#732020}
-.preview-banner{background:#fbf6e8;border:1px solid #e3d3a8;color:#5b4a1d;padding:12px 18px;font-size:15px;margin-bottom:20px}
+.preview-banner{background:#fbf6e8;border:1px solid #e3d3a8;border-inline-start:5px solid #a8823c;color:#5b4a1d;padding:14px 18px;font-size:15px;margin-bottom:20px;line-height:1.8}
+.preview-banner strong{display:block;color:#8a5a10;font-size:16px;margin-bottom:2px}
+.prev-tag{background:#a8823c;color:#fff;font-size:12px;font-weight:600;letter-spacing:.08em;padding:4px 10px;border-radius:2px}
 .gate{max-width:440px;margin:70px auto;background:#fff;border:1px solid var(--line);padding:32px}
 .gate h2{font-family:var(--serif);margin:0 0 8px;color:var(--navy)}
 .gate p{margin:0 0 18px;color:var(--muted);font-size:15.5px}
