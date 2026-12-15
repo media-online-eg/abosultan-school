@@ -41,8 +41,13 @@
   </div>
 </header>
 
-<nav class="nav" aria-label="قائمة الموقع">
+<nav class="nav" id="siteNav" aria-label="قائمة الموقع">
   <div class="wrap">
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>القائمة</span>
+    </button>
+    <div class="nav-list" id="navList">
     <a href="#home">الرئيسية</a>
     <a href="#about">عن المدرسة</a>
     <a href="#vision">الرؤية والرسالة</a>
@@ -52,7 +57,8 @@
     <a href="#results">نتائج الامتحانات</a>
     <a href="#honors">لوحة الشرف</a>
     <a href="#contact">تواصل معنا</a>
-    <a href="#quality">فريق الجودة</a>
+      <a href="#quality">فريق الجودة</a>
+    </div>
   </div>
 </nav>
 
