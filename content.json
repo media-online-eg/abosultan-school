@@ -1,0 +1,899 @@
+{
+ "updated": "2026-12-15",
+ "school": {
+  "name": "مدرسة أبو سلطان النموذجية المشتركة",
+  "short": "أبو سلطان النموذجية",
+  "sub": "( رياض أطفال - ابتدائي )",
+  "admin": "إدارة فايد التعليمية - محافظة الإسماعيلية",
+  "vision": "«متعلم متميز خُلقيًا وعلميًا، منتميًا لوطنه، مواكبًا للعصر».",
+  "welcome_title": "أهلًا ومرحبًا بكم جميعًا في موقع مدرسة أبو سلطان النموذجية المشتركة",
+  "welcome_body": "بوابتنا الرقمية التي تجمع الطلاب وأولياء الأمور والمعلمين في فضاءٍ واحد من التميّز والإبداع والتواصل، حيث نغرس القيم، ونصنع المعرفة، ونبني معًا جيلًا يحمل مصر في قلبه، ويصنع مستقبلها بعلمه وأخلاقه.",
+  "about_intro": "مدرسة أبوسلطان النموذجية الابتدائية المشتركة — تابعة لإدارة فايد التعليمية بمحافظة الإسماعيلية",
+  "about_body": "إننا نؤمن بأن الجودة ليست مجرد معايير تُطبق، بل هي ثقافة عمل ورسالة نؤديها بإخلاص، ورؤية نسعى من خلالها إلى بناء بيئة تعليمية آمنة ومحفزة، تحقق التميز والإبداع لأبنائنا الطلاب.",
+  "vision_desc": "نسعى إلى إعداد جيل متميز يمتلك العلم والأخلاق، ويعتز بوطنه، ويواكب متطلبات العصر والتطور التكنولوجي.",
+  "mission_intro": "انطلاقًا من رؤيتنا التربوية والتعليمية، نعمل على تحقيق رسالتنا من خلال مجموعة من الأهداف:",
+  "mission": [
+   "غرس القيم الأخلاقية في نفوس المتعلمين، وتعزيز السلوكيات الإيجابية والقيم النبيلة.",
+   "توفير بيئة تعليمية آمنة ومحفزة تدعم مهارات الابتكار والإبداع والتفكير النقدي لدى المتعلمين.",
+   "تطوير المهارات الأكاديمية والتكنولوجية للمتعلمين بما يواكب متطلبات العصر الحديث.",
+   "تنمية روح الولاء والانتماء للوطن لدى المتعلمين وتعزيز حب الوطن والمحافظة على مقدراته.",
+   "التنمية المهنية المستمرة لجميع العاملين بالمدرسة، والارتقاء بمستوى الأداء المهني والتعليمي."
+  ],
+  "card": [
+   {
+    "k": "اسم المدرسة",
+    "v": "مدرسة أبو سلطان النموذجية الابتدائية المشتركة"
+   },
+   {
+    "k": "التبعية الإدارية",
+    "v": "إدارة فايد التعليمية - مديرية التربية والتعليم بمحافظة الإسماعيلية"
+   },
+   {
+    "k": "تاريخ الإنشاء",
+    "v": "22 سبتمبر 1994"
+   },
+   {
+    "k": "تاريخ بدء العمل والدراسة",
+    "v": "1 أكتوبر 1994"
+   },
+   {
+    "k": "العنوان",
+    "v": "قرية أبو سلطان - منطقة المحطة / شارع المستشفى - مركز فايد"
+   }
+  ],
+  "card_note": "تُعد المدرسة من الصروح التعليمية الرائدة التابعة لإدارة فايد التعليمية بمحافظة الإسماعيلية. أُسست عام 1994 لخدمة أبناء قرية أبو سلطان والمناطق المجاورة، وساهمت على مدار أكثر من ثلاثة عقود في تخريج أجيال متعاقبة وتقديم خدمات تعليمية وتربوية ومجتمعية متميزة بالمنطقة.",
+  "leaders": [
+   {
+    "name": "إبراهيم عوض",
+    "role": "مدير المدرسة"
+   },
+   {
+    "name": "ابتسام جمال",
+    "role": "وكيلة المدرسة"
+   },
+   {
+    "name": "جمال عبدالقوي",
+    "role": "رئيس مجلس الأمناء"
+   }
+  ],
+  "stats": [
+   {
+    "n": "615",
+    "l": "عدد الطلاب"
+   },
+   {
+    "n": "37",
+    "l": "مدير مدرسة، وكيل المدرسة، معلمون، أخصائيون، إداريون، عاملون"
+   }
+  ]
+ },
+ "stages": [
+  {
+   "title": "رياض الأطفال",
+   "text": "تضم المدرسة مرحلة رياض الأطفال، ضمن إدارة فايد التعليمية بمحافظة الإسماعيلية."
+  },
+  {
+   "title": "المرحلة الابتدائية",
+   "text": "وتضم المدرسة المرحلة الابتدائية (مدرسة أبوسلطان النموذجية الابتدائية المشتركة)."
+  }
+ ],
+ "stages_note": "تفاصيل الصفوف والمواعيد تُضاف عند توفرها من إدارة المدرسة.",
+ "activities": [
+  {
+   "title": "ندوة تثقيفية عن الذكاء الاصطناعي والحماية الإلكترونية",
+   "body": [
+    "في إطار حرص مدرسة أبو سلطان النموذجية على تنمية وعي الطلاب ومواكبة التطورات التكنولوجية الحديثة، تم تنظيم ندوة تثقيفية بعنوان «الذكاء الاصطناعي والحماية الإلكترونية»، بمشاركة بعض طلاب المدرسة.",
+    "المحاضر: الأستاذ/ أشرف الطاهر",
+    "تناولت الندوة أهمية الذكاء الاصطناعي في حياتنا اليومية، ودوره في تطوير العملية التعليمية، إلى جانب التعريف بمخاطر الإنترنت وطرق الحماية الإلكترونية، وكيفية الاستخدام الآمن والمسؤول للتكنولوجيا.",
+    "وقد شهدت الندوة تفاعلًا ومشاركة مميزة من الطلاب، في أجواء تعليمية هادفة تسعى إلى بناء جيل واعٍ ومثقف رقميًا، قادر على التعامل مع تحديات العصر الحديث.",
+    "مدرسة أبو سلطان النموذجية.. علمٌ ووعيٌ وإبداع نحو مستقبل أفضل."
+   ]
+  },
+  {
+   "title": "فعالية تكريم المتميزين من المعلمين والطلاب",
+   "body": [
+    "في أجواء يسودها الفخر والاعتزاز، نظّمت مدرسة أبو سلطان النموذجية فعالية لتكريم نخبة من المعلمين والطلاب المتميزين، تقديرًا لجهودهم المخلصة وعطائهم المتميز، وتشجيعًا لهم على مواصلة مسيرة النجاح والتفوق.",
+    "وقد شرفنا بالحضور: الأستاذ/ تامر الجندي – وكيل الإدارة التعليمية، والأستاذ/ جمال عبدالقوي – رئيس مجلس الأمناء، والأستاذ/ إبراهيم عوض – مدير المدرسة، والأستاذة/ ابتسام جمال – وكيلة المدرسة.",
+    "وجاء هذا التكريم تقديرًا لما يبذله المعلمون من جهد وعطاء في أداء رسالتهم التربوية والتعليمية، واحتفاءً بالطلاب المتميزين وتحفيزًا لهم على مواصلة التفوق والإبداع.",
+    "فالمعلم هو صانع الأجيال، والطالب المتفوق هو ثمرة العطاء والاجتهاد، والتكريم الحقيقي هو أن نُقدّر كل من يبذل جهدًا ويصنع فرقًا.",
+    "كل الشكر والتقدير لإدارة المدرسة وجميع المعلمين والطلاب، ولكل من ساهم في إنجاح هذه الفعالية.",
+    "معًا نحو بيئة تعليمية متميزة، ومدرسة تصنع النجاح وتحتفي بالمبدعين."
+   ]
+  }
+ ],
+ "honors": {
+  "title": "لوحة الشرف",
+  "sub": "تكريم المعلمين والطلاب المتميزين",
+  "teachers": [
+   "شكري محمد عبد الكريم",
+   "إيمان حسن محمد",
+   "عمرو أنيس ذكي",
+   "فاطمة حامد محمود",
+   "أسماء فهمي خليل",
+   "ريهام مهدي احمد",
+   "سعاد السيد محمد",
+   "سمر عبدالله محمد",
+   "وردة عبد الهادي جودة"
+  ],
+  "students": [
+   "إبراهيم محمد إبراهيم",
+   "ريان محمود عبد الرسول",
+   "عمر تامر محمد عطية",
+   "هاجر محمود عبد القوي"
+  ],
+  "note": "المعلمون المكرمون في مسابقة أوائل الطلبة، والطلاب الحاصلون على المركز الثالث على مستوى إدارة فايد (تكريم 10 ديسمبر 2026)."
+ },
+ "contact": {
+  "address": "الإسماعيلية - مركز فايد - أبو سلطان - شارع المستشفى",
+  "phone": "0643401509",
+  "facebook": "https://www.facebook.com/Abo.Sultan.N2026",
+  "facebook_label": "الصفحة الإعلامية - مدرسة أبو سلطان النموذجية المشتركة",
+  "note": "سيتم إضافة بريد إلكتروني رسمي عند توفره."
+ },
+ "quality": {
+  "title": "فريق الجودة بالمدرسة",
+  "sub": "خاص بالمدرسة — الملفات متاحة لفريق الجودة",
+  "files": [
+   {
+    "t": "جدول زيارة المراجعة الخارجية للاعتماد (للمرحلة الابتدائية)",
+    "d": "صادر عن الهيئة القومية لضمان جودة التعليم والاعتماد",
+    "u": "https://drive.google.com/file/d/1q_5A3SJ8_6mcmOijEDW01zRhSt-zL5-n/view",
+    "k": "pdf"
+   },
+   {
+    "t": "خطة تحسين البيئة الداعمة",
+    "d": "خطة التحسين لمؤسسات التعليم قبل الجامعي - المرحلة الابتدائية",
+    "u": "https://drive.google.com/file/d/1ZJyXSMy7REyTC-Hzewfud6vdNfVB_ns2/view",
+    "k": "pdf"
+   },
+   {
+    "t": "الدراسة الذاتية للمدرسة",
+    "d": "الدراسة الذاتية لمؤسسات التعليم قبل الجامعي - المرحلة الابتدائية",
+    "u": "https://drive.google.com/file/d/1KT1tb2fA_KNlmnkNiOFeiatBFd8uok9F/view",
+    "k": "pdf"
+   },
+   {
+    "t": "نواتج التعلم",
+    "d": "ملف مسح ضوئي، 35 صفحة، نواتج تعلم وخطط لمواد مختلفة",
+    "u": "https://drive.google.com/file/d/1Vs1Egv1G8eI675htmPlceKUYIYvMBjhW/view",
+    "k": "pdf"
+   }
+  ]
+ },
+ "footer": {
+  "credit": "أشرف الطاهر",
+  "credit_url": "https://www.facebook.com/ashraf2017"
+ },
+ "news": [
+  {
+   "title": "تكريم المعلمين والطلاب المتميزين في مسابقة أوائل الطلبة",
+   "date": "2026-12-10",
+   "body": [
+    "في أجواء من الفخر والاعتزاز، كرّم الأستاذ/ إبراهيم عوض، مدير مدرسة أبو سلطان النموذجية، السادة المعلمين الذين أسهموا في مساعدة أبنائنا الطلاب على اجتياز مسابقة أوائل الطلبة، تقديرًا لجهودهم المخلصة وعطائهم المتميز.",
+    "المعلمون المكرمون",
+    "١- أ/ شكري محمد عبد الكريم",
+    "٢- أ/ إيمان حسن محمد",
+    "٣- أ/ عمرو أنيس ذكي",
+    "٤- أ/ فاطمة حامد محمود",
+    "٥- أ/ أسماء فهمي خليل",
+    "٦- أ/ ريهام مهدي احمد",
+    "٧- أ/ سعاد السيد محمد",
+    "٨- أ/ سمر عبدالله محمد",
+    "٩- أ/ وردة عبد الهادي جودة",
+    "كما كرّم مدير المدرسة الطلاب المشاركين في المسابقة والحاصلين على المركز الثالث على مستوى إدارة فايد، وهم:",
+    "الطلاب المكرمون",
+    "١- إبراهيم محمد إبراهيم",
+    "٢- ريان محمود عبد الرسول",
+    "٣- عمر تامر محمد عطية",
+    "٤- هاجر محمود عبد القوي",
+    "وحملت شهادات التقدير توقيع مدير المدرسة أ/ إبراهيم عوض، ووكيل المدرسة أ/ ابتسام جمال، وأشادت بما قدّمه المكرمون من جهد وعمل مخلص، وإسهامهم الفعّال في مسابقة أوائل الطلبة.",
+    "ويأتي هذا التكريم في إطار حرص إدارة المدرسة على تحفيز أبنائها الطلاب على مواصلة التفوق والإبداع، وتقديرًا لدور المعلمين في أداء رسالتهم التربوية والتعليمية.",
+    "صور من التكريم",
+    "شهادات التقدير"
+   ],
+   "images": [
+    "https://lh3.googleusercontent.com/d/1FPO8ecXVh7LDLGIshodIr0D5tu_PHrHI=w1600",
+    "https://lh3.googleusercontent.com/d/1XHJzNNikFmu16tZU9ekObDV31mp4NDPO=w1600",
+    "https://lh3.googleusercontent.com/d/1nmwu3rRZL5npJphuCUJ_stTKycM2FzHv=w1600",
+    "https://lh3.googleusercontent.com/d/1vOwaVkPlN1JvLZr-R8F7BCA5n2F2HmHT=w1600",
+    "https://lh3.googleusercontent.com/d/1mZZHz_dtL_biHY_TyFzgLeHKl_8RLual=w1600",
+    "https://lh3.googleusercontent.com/d/1JW1gsteCHaJ-MctEW0pTUZvliDqrwwIP=w1600",
+    "https://lh3.googleusercontent.com/d/13sKhz3tkhvEAzEXr6H5butfPjlpxEKgo=w1600",
+    "https://lh3.googleusercontent.com/d/16ZslyyOklV0tRTl8aR9oXdYeh_8fdPld=w1600",
+    "https://lh3.googleusercontent.com/d/1YJgXlmOgcMEIV2GljCYtePHaZ71KInnz=w1600",
+    "https://lh3.googleusercontent.com/d/1ToR0dBbfxW3C59jb_smgPBQRYlEbA7Xw=w1600",
+    "https://lh3.googleusercontent.com/d/13AjqdLvRvGGJOrLgX8L7QajYgZ-JY9rP=w1600",
+    "https://lh3.googleusercontent.com/d/1yvaI7AewPGa0QxbU_rvcGVKMk8XPdOIe=w1600",
+    "https://lh3.googleusercontent.com/d/11hC2rUGQxsPqM_AKhvDNLXF7XznQNXfi=w1600",
+    "https://lh3.googleusercontent.com/d/1x-FQwubx-R_ak94uwrb9DY-bhgzxPMgR=w1600",
+    "https://lh3.googleusercontent.com/d/13SRxPP5RkPiapJ1ewXVgREvCqUIESZcR=w1600",
+    "https://lh3.googleusercontent.com/d/1DB_cv9J0bRZetzc3I3IEEM4yyNNFAukw=w1600",
+    "https://lh3.googleusercontent.com/d/1nmZ1jz3t8I3K9VmgiTEuIPlF7sh9a2KU=w1600",
+    "https://lh3.googleusercontent.com/d/1bh76jM3KEmBEn1YxQCbwD5V8QO96cb7J=w1600"
+   ],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/12/blog-post_09.html",
+   "id": "n01"
+  },
+  {
+   "title": "مسابقة أوائل الطلبة.. طريق التميز والإبداع",
+   "date": "2026-12-06",
+   "body": [
+    "في أجواء يسودها الحماس والتنافس الشريف، حقق طلاب مدرسة أبو سلطان النموذجية المركز الأول في مسابقة أوائل الطلبة.",
+    "وفاز بالمسابقة كل من:",
+    "ابراهيم محمد ابراهيم",
+    "ريان محمود عبدالرسول",
+    "عمر تامر محمد",
+    "هاجر محمد عبدالقوي",
+    "وتتقدم المدرسة بخالص الشكر والتقدير للسادة معلمي المدرسة، وأخص بالذكر:",
+    "أ/ إيمان حسن محمد",
+    "أ/ وردة عبدالهادي جودة",
+    "أ/ فاطمه حامد محمود",
+    "أ/ اسماء فهمي خليل",
+    "أ/ ريهام مهدي احمد",
+    "وخالص الأمنيات بالتوفيق والنجاح لجميع أبنائنا الطلاب.",
+    "مدير المدرسة: ابراهيم عوض",
+    "وكيل المدرسة: ابتسام جمال"
+   ],
+   "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPpPbKOOp2lQngiek9XGr3odzkqQUrC1Lig9qABBA1SEDNqIsDnbmIHrOQ3kmBi4-RDfV7JSfYCMSf5dyRsAMA30UzfcYJBi0swK9aS1ATWyPKovFhEJNIq6Ee4k5L9iX0LlO_4n7FbQ8zk8X7cCjb-CvSGxe8VWlp9uIC25K0KQH9pGT6tRjXkOhu2S1-/s320/8-image-ead71951.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhss8CRir5SFMalrJG6QS7NctGNY0Z49qChaQLXo5EEX-RQN7A-Lqi5uo7DNgpws00TiNX9Je5dQhSV9NtskICMI08oCZsguqiwT8jvwZj1hakZahjDnG5TOmuMM1cjtr4owHHcLmKQS_RbhzDYrLlaxWVEpSN1-Nk0m-braXuYAzDmxw0kNlziMMiTztG3/s320/1-image-df68dce3.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhi0Q-JkwGSnniploNtOhV1yG-P64eFcs9YQSMuzHZIxY1erB3DyiBFnuYuGBLAsEGXwtRFsHXtysj8VBXnuNvQOyR9HgLN0CA-GqdenTekHEpPwe_PacSKy-iObd-KztgVl8YL9JBekj2kMslLJpvVN5UthuXSI41_NoV-Udnhc04W3Wm7PIbME0k_SWT0/s320/2-image-fd702dc9.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwat6qGtA3NlyY6C_nUj81e_vvNSVxrl4JoRabXFJSRSnVZrbAxMFpTCucl044jicJzL0jFsDpWc8PdJWq_ZsZ_hyphenhyphenRloEpznQkqsv1elkswdbj8i-IL5O6oRFFEzc35PvyCC8OPih1pZuV6hf_vr-S0XBfB5G_7n-j1SA-HiNzwEbk5JXVbijlGSF9h7MG/s320/3-image-c0c60e7a.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiflANyxKWiILtaV39XlulMYppjhYOpfLl6gK3whGhhopsvenXph3eaKehT0orr7pV1nz4Ks3sCKcQYpN5yZ7kAcOg8qeKPQznat0EZqcH6b65adO5AfOA6jUYCUBVT8zvinR5lCqUzSQoyveiYfzSEbpjP7gR7S2S-x22isRWPaXhE8FxoFFhgogd2VUPm/s320/4-image-4d4717b4.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyf0MdJr_XBuu00kKx0dTdan1flNsmJgfGx0Bug0WtY-QU-O8EovMxAhXHjaV-tBf8nX6Dyerz0yL_6NrHXacaBp8n1FWK_CItU9MxcMFE94Ky5zb74HXI8Cr6Q7Jm8ewTfzcX7rWWz1HNecR83EYKJmtG-rmYAcuybzUkr0yxmxHudOC6hlvYYHP-sdJt/s320/5-image-7edb0481.jpg"
+   ],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/12/blog-post.html",
+   "id": "n02"
+  },
+  {
+   "title": "ختام المرحلة الأولى من البرنامج التدريبي «الواقع المعزز لتعليم مبتكر» بمشاركة أشرف الطاهر – أخصائي تكنولوجيا بالمدرسة",
+   "date": "2026-12-03",
+   "body": [
+    "اختُتمت المرحلة الأولى من البرنامج التدريبي «الواقع المعزز لتعليم مبتكر» بعد سبعة أيام حافلة بالعطاء والإنجاز، امتزجت فيها المعرفة بالإبداع، والتكنولوجيا بالطموح، وذلك في إطار دعم التنمية المهنية المستدامة للمعلمين وبناء قدراتهم وتطوير مهاراتهم الرقمية.",
+    "وتشرفت المدرسة بمشاركة الأستاذ / أشرف الطاهر – أخصائي تكنولوجيا بالمدرسة، ضمن فريق التدريب.",
+    "وتم حضور التدريب بموافقة وإشراف الأستاذ / إبراهيم عوض – مدير المدرسة، ومتابعة الأستاذة / ابتسام جمال – وكيلة المدرسة.",
+    "وقد حضر التدريب للاستفادة كمتدربين من المدرسة: الأستاذة / ابتسام جمال، والأستاذة / إيمان حسن، والأستاذة / فاطمة حامد، والأستاذة / أميرة جمال.",
+    "وجاء البرنامج بدعم ومتابعة الأستاذ / عبدالمنعم محمد عبدالرسول – مدير إدارة فايد التعليمية، والأستاذ / تامر خالد الجندي – وكيل إدارة فايد التعليمية.",
+    "كل الشكر والتقدير لجميع القيادات التعليمية على دعمها المتواصل، ولإدارة المدرسة على حفاوة الاستقبال، وللزملاء المتدربين على تفاعلهم الراقي ومشاركتهم الفعالة.",
+    "معًا نحو تعليم مبتكر، ومعلم مبدع، وجيل قادر على صناعة المستقبل."
+   ],
+   "images": [],
+   "source": "sites",
+   "url": "",
+   "id": "n03"
+  },
+  {
+   "title": "استراتيجية «سؤال داخل بالونة»",
+   "date": "2026-12-03",
+   "body": [
+    "في جو مليء بالحماس والمنافسة والتفاعل الإيجابي بين الطلاب، تهدف هذه الاستراتيجية إلى:",
+    "1️⃣ كسر روتين الحصة التقليدية2️⃣ تنمية روح التعاون والمنافسة3️⃣ تثبيت المعلومة بطريقة ممتعة وشيقة4️⃣ اكتشاف المبدعين والمتفوقين",
+    "كل الشكر لأبنائنا الطلاب على تفاعلهم الرائع ومشاركتهم المتميزة.",
+    "تحت إشراف: أ. إيمان ساميوكيلة المدرسة: أ. ابتسام جمالمدير المدرسة: أ. إبراهيم عوض"
+   ],
+   "images": [],
+   "source": "sites",
+   "url": "",
+   "id": "n04"
+  },
+  {
+   "title": "أنشطة صفية: لوحات فنية ومسابقات تفاعلية في الرياضيات",
+   "date": "2026-12-03",
+   "body": [
+    "في إطار الأنشطة الصفية، قام طلابنا بعمل لوحات فنية مميزة لمادة الرياضيات، والمشاركة في مسابقات تفاعلية داخل الفصل، بهدف تنمية روح التعاون والإبداع والمنافسة الشريفة.",
+    "مجهود يستحق الشكر والتقدير لكل طلابنا المتميزين ولأبطالنا الصغيرين 🌟"
+   ],
+   "images": [],
+   "source": "sites",
+   "url": "",
+   "id": "n05"
+  },
+  {
+   "title": "حصة تفاعلية من داخل فصل 2/3",
+   "date": "2026-12-03",
+   "body": [
+    "استراتيجية التعلم النشط وتفعيل التحفيز والتشجيع بين الطلاب، فهي تجمع بين التعلم والمرح والتحفيز.",
+    "الأستاذة إيمان ساميتحت إشراف وكيلة المدرسة الأستاذة ابتسام جمالومدير المدرسة الأستاذ إبراهيم عوض"
+   ],
+   "images": [],
+   "source": "sites",
+   "url": "",
+   "id": "n06"
+  },
+  {
+   "title": "مشاركة التلاميذ في توضيح القواعد النحوية بطريقة مميزة وجاذبة للانتباه",
+   "date": "2026-12-03",
+   "body": [
+    "تحت إشراف الأستاذة: فاطمة عبد الصبور"
+   ],
+   "images": [],
+   "source": "sites",
+   "url": "",
+   "id": "n07"
+  },
+  {
+   "title": "نشاط الجهاز التنفسي للطالبة تمارا عبد الرحمن تحت إشراف الأستاذة إيمان حسن، كبير معلمين علوم",
+   "date": "2026-12-03",
+   "body": [
+    "نشاط الجهاز التنفسي للطالبة تمارا عبد الرحمن تحت إشراف الأستاذة إيمان حسن، كبير معلمين علوم"
+   ],
+   "images": [],
+   "source": "sites",
+   "url": "https://www.facebook.com/share/v/1DhCo1u8GW/",
+   "id": "n08"
+  },
+  {
+   "title": "شكر وتقدير وعرفان للجنة الجودة والاعتماد 🏆🌹",
+   "date": "2026-11-28",
+   "body": [
+    "🏫 بكل مشاعر الفخر والاعتزاز، تتقدم إدارة مدرسة أبو سلطان النموذجية وجميع أعضاء هيئة التدريس والعاملين بها، بخالص الشكر والتقدير والعرفان إلى السادة أعضاء لجنة الجودة والاعتماد، على تشريفهم لنا بزيارة مدرستنا لتقييمها في إطار إجراءات تجديد الاعتماد.",
+    "✨ لقد سعدنا بتواجدكم الكريم بيننا، ولمسنا منكم الرقي في التعامل، والمهنية في الأداء، والدقة في التقييم، والحرص على الارتقاء بالمنظومة التعليمية.",
+    "🎯 إن زيارتكم الكريمة تمثل دافعًا قويًا لنا لمواصلة مسيرة التميز والإبداع والتطوير المستمر، وترسيخ ثقافة الجودة، وتحقيق أعلى معايير الأداء المؤسسي والتعليمي.",
+    "💐 كل الشكر والتقدير لجهودكم المخلصة، وتوجيهاتكم البنّاءة، وعطائكم المتميز في دعم مسيرة التعليم والارتقاء بمستقبل أبنائنا الطلاب.",
+    "🤝 سعدنا بحضوركم، وتشرفنا بلقائكم، واعتززنا بزيارتكم، فلكم منا كل الاحترام والتقدير.",
+    "🏆 في مدرسة أبو سلطان النموذجية، الجودة ليست مجرد شهادة اعتماد، بل ثقافة نؤمن بها، ورسالة نحملها، ومسيرة عطاء وتميز نواصلها بكل فخر وإصرار.",
+    "🌟 معًا نصنع التميز... ومعًا نبني المستقبل.",
+    "🇪🇬 حفظ الله مصر، ووفقنا جميعًا لخدمة الوطن والارتقاء بمنظومتنا التعليمية.",
+    "#مدرسة_أبو_سلطان_النموذجية #الجودة_والاعتماد #تجديد_الاعتماد #مسيرة_تميز_وعطاء #الجودة_ثقافة_وأسلوب_حياة #معًا_نصنع_المستقبل"
+   ],
+   "images": [],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_28.html",
+   "id": "n09"
+  },
+  {
+   "title": "ترحيب وتقدير... زيارة نعتز بها ✨🌿",
+   "date": "2026-11-24",
+   "body": [
+    "🌿✨ ترحيب وتقدير... زيارة نعتز بها ✨🌿",
+    "🏫🎓 مدرسة أبوسلطان النموذجية الابتدائية المشتركة",
+    "🌹 بكل مشاعر الفخر والاعتزاز، تتشرف إدارة المدرسة بالترحيب بالسادة أعضاء فريق هيئة ضمان الجودة ، في زيارتهم الكريمة للمدرسة، والتي تمثل خطوة مهمة نحو دعم التميز والارتقاء بالعملية التعليمية.",
+    "🌟 وتتشرف إدارة المدرسة باستقبال السادة أعضاء فريق الجودة:",
+    "🥇 الدكتورة / عواطف فتحي السيد إسماعيل أبو زيد",
+    "👑 رئيس الفريق.",
+    "🌷 الدكتور / أحمد سيد أحمد الشاطر",
+    "🤝 عضو الفريق.",
+    "🌷 الدكتورة / أسماء ثروت محمد عبد الله",
+    "🤝 عضو الفريق.",
+    "🌿 إننا نؤمن بأن الجودة ليست مجرد معايير تُطبق، بل هي ثقافة عمل ورسالة نؤديها بإخلاص، ورؤية نسعى من خلالها إلى بناء بيئة تعليمية آمنة ومحفزة، تحقق التميز والإبداع لأبنائنا الطلاب.",
+    "🤝 ونثمن جهود السادة أعضاء فريق الجودة، ودورهم في دعم المؤسسات التعليمية ونشر ثقافة التطوير والتحسين المستمر.",
+    "🌹 أهلاً وسهلاً بحضراتكم في مدرستكم، وشرفتمونا بزيارتكم الكريمة، ونتمنى لكم زيارة مثمرة وموفقة.",
+    "🇪🇬 معاً نحو تعليم متميز... وجودة تصنع المستقبل.",
+    "💚 إدارة مدرسة أبوسلطان النموذجية الابتدائية المشتركة",
+    "#مدرسة_أبوسلطان_النموذجية",
+    "#هيئة_ضمان_الجودة",
+    "#الجودة_والتميز",
+    "#التعليم_أولاً",
+    "#نحو_مستقبل_أفضل"
+   ],
+   "images": [],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_24.html",
+   "id": "n10"
+  },
+  {
+   "title": "يوم من الوفاء والتقدير والتميز بمدرسة أبو سلطان النموذجية🌟🏆",
+   "date": "2026-11-24",
+   "body": [
+    "في أجواء يسودها الفخر والاعتزاز، نظّمت مدرسة أبو سلطان النموذجية*فعالية لتكريم نخبة من المعلمين والطلاب المتميزين، تقديرًا لجهودهم المخلصة وعطائهم المتميز، وتشجيعًا لهم على مواصلة مسيرة النجاح والتفوق. 🎓👏",
+    "🌹 وقد شرفنا بالحضور:",
+    "- الأستاذ / تامر الجندي – وكيل الإدارة التعليمية.",
+    "- الأستاذ / جمال عبدالقوي – رئيس مجلس الأمناء.",
+    "- الأستاذ / إبراهيم عوض – مدير المدرسة.",
+    "- الأستاذة / ابتسام جمال – وكيلة المدرسة.",
+    "✨ وجاء هذا التكريم تقديرًا لما يبذله المعلمون من جهد وعطاء في أداء رسالتهم التربوية والتعليمية، واحتفاءً بالطلاب المتميزين وتحفيزًا لهم على مواصلة التفوق والإبداع.",
+    "📚 فالمعلم هو صانع الأجيال، والطالب المتفوق هو ثمرة العطاء والاجتهاد، والتكريم الحقيقي هو أن نُقدّر كل من يبذل جهدًا ويصنع فرقًا.",
+    "🌟 كل الشكر والتقدير لإدارة المدرسة وجميع المعلمين والطلاب، ولكل من ساهم في إنجاح هذه الفعالية.",
+    "معًا نحو بيئة تعليمية متميزة، ومدرسة تصنع النجاح وتحتفي بالمبدعين.",
+    "👏 تحية تقدير واعتزاز لكل من يعمل ويجتهد من أجل رفعة مدرستنا وأبنائنا الطلاب.",
+    "#مدرسة_أبو_سلطان_النموذجية",
+    "#تكريم_المتميزين",
+    "#تقدير_المعلم",
+    "#التميز_والتفوق",
+    "#التعليم_رسالة_وبناء_أجيال"
+   ],
+   "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSCSgcvViVq1sUOFYsEJ2hmhJzrVsCWzhagIAm8SBuMyZQloXAMiCu-EMK-Wls-9ml0vw6kRQbChuEHw7ew0ZZ4SI_4KnoeKQLp46VT1AOd_CbDLWjIDZ_8biNE-fwJzMoBLQFRDYqfG2CqbcJbDW4wkaexaNZJKALvh1zx_NJFJfPOB24w7ZjHOuc-vsE/s320/IMG-20261124-WA0030.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEih0oBWbcD40XkY2LbzpsfrsghKv7A9RPnsf3C9crP5l4kgmlWKfesvBpnTvBueuhn0AuFxn7dR81xSQF6yHamzsPaWqpIfCRBa3c00hLDNzX51RSm-WM08Xck-zvGQvSS0axBHjgJ41M3sxieNgwqRIkDuOMt5FIMmACzEq8hl7UMuDQtdu9PaYskxZ4Lf/s320/IMG-20261124-WA0042.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhng_tlLrj7UITbRgdlt274z3KaN-rWCAxsVTs9ZUfn1UHeEZy5yb8TKRQ40c9Y0fznoyDSa5IJGetNn_u3bdBr4k5s0y6O_F1vdsH8DYSP-g0K7rOXpKGr4RiZ-W707yGOt-eB9qB8JiX74bGl5weOJeOjW7BT98eh1yaB3I_bWWqZMQuTqdi2W_r4ZKMM/s320/IMG-20261124-WA0035.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7d4nUe5lSFHcI3hb6KgWKC-D0ynCE0aDIxcGZ97ZIqJlQX6jeflVerjptMN7sBG5mtDi85llzHj85rraKH9W-bVLLBmtPTB7ZUgWJSyhP8k02q8O3iJV5y9B0t-dP4kWGd2-N2bJcH4-ZaBrFVUzKNCCFMtd_LVtPfb6Nec9XX5NFoePCPuA8WQ-Qpf1y/s320/IMG-20261124-WA0037.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgK8ZWudmq5WUzQAkV3FpLTwTUPcdtiWcO1yeMJhlAaGeu5oFIuF3NC8RNPsf9_c6UWQev29s6oZQ15huixDg00rJs5Fy0K1HDflI0av3NqhO1ItVmTn-GO0yj0cK2KkjxDS87nRZ6sZQAJ0S5QXpWBBPq565W1seSrJQ0W6WjecaxHUQTtMoxpesssP7V6/s320/IMG-20261124-WA0048.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDG9NlADzPMi6wK00uuDwpMYBaga6lsD_btj9FV_XSO7JDhZeYq5JXQpaT_jOTSZpX1OeK9tsUhcefMPwONl6owaozclCw36zficeeYjOILPivU3vQWKA6pbvP_upeM5D1inAAUwiLJWmwfQs-oGY9uxRbGu_pYoxVCnaUtZdYnkqE7I73tv4VJsg5YQXJ/s320/IMG_20261124_101037_537.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfI0vhd0MPIdUbJFfNv871tS3PIhKwKleoO2gu_AiyG-VdVwih1oGFHii7yiVQ3B8wgBEBZKe4kBIlP18fHem3r0sQYJALJK6EL2FjuTrtj7yHgkl3zeIzCTH6qxPCa-JrpMdwIp9GHXuEJSawKT5HhThsaMjVNxMnYjR9U5R0k1gRamWciL8cceRoUTFU/s320/IMG_20261124_101022_215.jpg"
+   ],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_974.html",
+   "id": "n11"
+  },
+  {
+   "title": "مدرسة أبو سلطان النموذجية.. على أتم الاستعداد لاستقبال لجنة الهيئة القومية لضمان جودة التعليم والاعتماد 🌟",
+   "date": "2026-11-23",
+   "body": [
+    "🌟 مدرسة أبو سلطان النموذجية.. على أتم الاستعداد لاستقبال لجنة الهيئة القومية لضمان جودة التعليم والاعتماد 🌟",
+    "في إطار حرص مدرسة أبو سلطان النموذجية على تحقيق التميز والارتقاء بالعملية التعليمية، تتواصل الاستعدادات على قدم وساق للانتهاء من كافة التجهيزات والاستعدادات اللازمة لاستقبال لجنة الهيئة القومية لضمان جودة التعليم والاعتماد.",
+    "حيث يتم العمل بروح الفريق الواحد لاستكمال أعمال التجهيز والتنظيم، ومراجعة الملفات والسجلات، وتجهيز الفصول والقاعات والمرافق، والوقوف على مدى توافر معايير الجودة داخل المدرسة.",
+    "ويأتي ذلك بفضل جهود إدارة المدرسة، وجميع العاملين بها، وتعاون أعضاء هيئة التدريس والإداريين، وكل من يساهم في تحقيق هذا الهدف.",
+    "🌹 كل الشكر والتقدير لكل من يبذل جهدًا مخلصًا من أجل رفعة مدرستنا وظهورها بالصورة المشرفة التي تليق بها.",
+    "💪 معًا نحو الجودة والتميز والاعتماد.",
+    "🏫 مدرسة أبو سلطان النموذجية",
+    "الجودة مسؤولية الجميع.. والتميز هدفنا.",
+    "#مدرسة_أبو_سلطان_النموذجية",
+    "#الجودة_والاعتماد",
+    "#التميز_التعليمي",
+    "#معا_نحو_الأفضل",
+    "ادمن#اشرف"
+   ],
+   "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlbjZj7jFUzXMSuE0ZiMSNFxr8WZ3ntABcYfLJZT6wm-a96Ti0l_0POunUaB5hYKWx5UMzjFeTC2ZC_7uRdWpHZgSCsAKXf_st0HpA67nuUkMoRl-O4QkdqFcDmqMIKtUtThDO6RT6aIicdhTnH30UIuleqGO6w8bpSqNSY2Vsk7uzbc_IP4PONIKBoR-q/s320/IMG_20261123_083714_155.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGsjEzzl6AXeBo7Nl6UmNgmvWK9PV89zbIgXcwMSgdyJ2NGWm3oszMYWOon3BxqFpYBrSOlMINVVjZpZJvS9b_K8jqszPoHG8y8Sovk1iYpnRA-Go26qBN8R-wnkxVhSG9QWd1X41uxSEiw3DaBJrXzKqCh4XMuoYm296qWjLxzfhOqcneyt84tMXkNKIy/s320/IMG_20261123_083655_209.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2Y66Au5eykBrRMwxxJsz9GSWNbB9nES9L9XtXsYJcR35w6ngZzBAxvU5rb4P91vIo9F_26W40jLgm86qbiUlj1yiZT_KhbQlk9_Aqqa3YESJNnQC5ABp-0lnuwKmA160XqUzCtC1_-uTOiV1yZAiuM9ogtB5coWbNKmetsRasWlapXwiBSEI9YvcE01h1/s320/IMG_20261123_083649_221.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1Br-Bkm2NWup-sno2X7Kw1bMEPhtHnoKjp36_UJv6wVJcgPoqT3gITNnPSd2OkV4EZM_dtk1ms6ze5ChmZho2M7PDOm6ufD2OMCvaLcj9un_WPY5dK-Looceo6g8DkYg-0MpVbRR2LSDrRR3Hp1NcUziHWUxfGHLTAIz6i-N5NOo3XSKGGzIDr9pDqIXV/s320/IMG_20261123_083606_407.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEJXU6Byt2mOHFH4joQoinrHgxTKnfsaKMGJ47QLbYLkCC4jBdf6r7gWMTBiPIVIlitTzBOfs9I9Xo6WBIWOkOR1gH3sc4cjbMK7MNmjFcZ693WsrQsIXFFRXQ9d-nEpKQ0ER8tac0GjFHE8cPui6w7_Blg-nnv4uHzZVqpnji02LGv7NlhQuP02WKdI63/s320/IMG_20261123_083514_973.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZ_PBIqTM8rLlnKxZOnghvMgFXpmLtEqzR0kOr2370v68y2W0pjj1Ar4hKkyh-Um7bbYiJoxBlgrHd3fQ9DoZ65i63uAt2kSuuRSmER2qe2GuTfngp1uXV9CsR9DggnjkdhAgjQoeG8J-EAGl3Q0cIsjTeiyNQ0Tv4EsnaP1MbkabJcRjngJEaozOYPv5u/s320/IMG_20261123_083459_660.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjw9br3OU7H9iiTLYeVZ5yZ2M0HGwbVHPinWGtODM5xmjAD-E1CcT-e2duhYm_FZz_xNZ_YjUfjYc-6vXoRdXEtFngZTBPmRDPeA8Yu_J_iAKa2hfI21jk1ZNvVXhHNF-jvapv1OiDorw9nYjtjgZKz290TPrmR4BoOD1G8SIr9U1ESqRwuMEDhPjIq9pk0/s320/IMG_20261123_083432_289.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiukV6p54rRLb7dhrDqHn9YDPdD587sLtNwpT6A-lHwOOe-wPG23S5dTFZXCNlwiqpNYmXSYmNdXI-4Iwp-SOZm0TwTAi6e_dJNBYEdS1rZ0PSgx7XQQ1dm9jhUGxEfuIF8fjSfFCSgEEH8xTvBVU3BFFAM8w2CnFdQoEDtlkaQ3AzUXMe-btffQAe3XsPD/s320/IMG_20261123_083424_001.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj55BI6SnSk2k_JGX3dvP6IiiluHFI89oaUlUHCbnKl42SkkFztBS4oGMy2nQyrrP_LSE3tuxC0cHV0vTljnnQBO3YXNz-TdCrWchGqCxBSmDnJYRJKw3zsGL0gxI08pKQxuLPfKvBUKzU2gJ4fQxLNd0lqGSX7keu14cMPfkHp3iEufXH6CBCKEVkhM8Bf/s320/IMG_20261123_083417_137.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaMgiNPFCCIPr55UhHBuVNOcuESkuxiPIi4LDxGiuyXxbJCepKnOkT2tOgLj3rRo95XR5VssGkRv73Qqaqbf-dcbGgZF8utPYzxfk6cPMIYdb3CQQ0TpEIl_Whd3OztxjRPW8Kip0pjKesvIsI2vbr1cOK8UWesBqiz3kOyr9FSxV7JHh4-eSoxYtyd6Cw/s320/IMG_20261123_083406_933.jpg"
+   ],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_22.html",
+   "id": "n12"
+  },
+  {
+   "title": "ندوة تثقيفية عن الذكاء الاصطناعي والحماية الإلكترونية 🔐🌐",
+   "date": "2026-11-23",
+   "body": [
+    "🤖💻 ندوة تثقيفية عن الذكاء الاصطناعي والحماية الإلكترونية 🔐🌐",
+    "في إطار حرص مدرسة أبو سلطان النموذجية*على تنمية وعي الطلاب ومواكبة التطورات التكنولوجية الحديثة، تم تنظيم ندوة تثقيفية بعنوان «الذكاء الاصطناعي والحماية الإلكترونية»، بمشاركة بعض طلاب المدرسة.",
+    "🎤 **المحاضر: الأستاذ/ أشرف الطاهر**",
+    "تناولت الندوة أهمية الذكاء الاصطناعي في حياتنا اليومية، ودوره في تطوير العملية التعليمية، إلى جانب التعريف بمخاطر الإنترنت وطرق الحماية الإلكترونية، وكيفية الاستخدام الآمن والمسؤول للتكنولوجيا.",
+    "✨ وقد شهدت الندوة تفاعلًا ومشاركة مميزة من الطلاب، في أجواء تعليمية هادفة تسعى إلى بناء جيل واعٍ ومثقف رقميًا، قادر على التعامل مع تحديات العصر الحديث.",
+    "مدرسة أبو سلطان النموذجية.. علمٌ ووعيٌ وإبداع نحو مستقبل أفضل. 🌟",
+    "#مدرسة_أبو_سلطان_النموذجية",
+    "#الذكاء_الاصطناعي 🤖",
+    "#الحماية_الإلكترونية 🔐",
+    "#التكنولوجيا_الحديثة 💻",
+    "#التوعية_الرقمية 🌐",
+    "#تعليم_متميز 📚"
+   ],
+   "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDAxFfCoAMNwtUmi4fSbDPK784_pjQVqqzzKypLCox_pAiOS4uDPMiUMDzUaA85mldsmzWm4VIQ3ZUJZYCLyYY4XeZXHZBfc8LfERPQu9JPBrDz13pamDms11X8_eArM-AvbUKKSJfnti6Kk7xE53my74BE4UmFanQbvSC8a0WixaTMaq6SBwKf47_Hcew/s320/Screenshot_20261123-121043.png",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf9-2lgo5LaP8XGXpG89oU7ItTkWYzFkKJyD7AjVPYUb3M7OoCVeUz8Xw5PMgSH6YlHRu3s1tHhJKqHejlTOvwZFINJa2gi9N5qwDMXEWWDfoNzcrbY7fQGrnddntD1rGRvG12dm0Or8usglX4b2nVzxvdgdwSD1k6oGcbjtsOPe70_8JpRZXAm0o_BeCN/s320/Screenshot_20261123-121033.png",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjExwctHUwd259Pw-NUySNTwv9249nQnRqzXMe0xfbrRElNR6NX2XoHe5fNQ8rhn-NIYTW2yg8qWOFEHRdoUCXQ8YXEaZKou6NxQD_ir-_S9spMDjjyaV_rVT8DhO0wruyKQTqGgU5UqsphCWHTI9nVUxF28t17JvI8o9HsHxcCi6PW6VXzrb_S-IDGvt_K/s320/Screenshot_20261123-121005.png",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjc0YaAdpZrGGomQK64fC4iFWw7pK4QF2tJVO2U680EJjtc8BsLDUIVzE-SbX-77qPirkZgGFbAxDIT18R7T0wbeWLcad-yVrCZ8IuTwtsthn8BR73ecVXqpMZdRQhviIgqqNqL_jFpxJDUujjbD3KyV466Cg0BPDuC9yP3erxNSwU313XHf6hjaK-nOAdi/s320/Screenshot_20261123-120936.png",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1wuuhd_vJC7JpjEVd3wjAW3Y9km8ggdmT2W8jeiG6hBhrUBY4t6bFMya4BPVpUocu1wsezWQyvJW4EqFPCM7vQEkT25ZdLFzQ_xD9mbV57q6GPjwmPolXqo-mD5EaDnaznCeN2cn4zQgeO1U4JnaPkaQrLLGp5ArKsXJ9nhQh_5GE9a3qhpwMjcB4iXu7/s320/Screenshot_20261123-120924.png",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjED8K2bMaPHl6TDUsiP2lk5eKHn5zyUNYKeYO8a3eB1u4PQFKIC4u51nURA041pR3eFnWup9-nFuGKc0XdDRDSRRxWKzqwLLMquRBH6yP8wPQfMTgJX5asYBssDQAucHFujmo6mIIKPy3k_wcQ2fYG25i36TERHTjz5YtYgLZ-3w34FEJu3v7RqNt3Hdse/s320/Screenshot_20261123-120903.png",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7XiHO4EaQJ6KobZMaYelfLAaUYnJga4O0jUsuSdPlnvCVdlLFssXag5u34pxaCGjZk0LqpuWAGozPKrzgtPOs3I1PKWuZpMakHHIQFmtGKgp5fDWgB4OFc7pjtMI9cdZMAcm6M-UtPV-ZRiB0BNkeWpinq5cYt897lwH9vUZOKHgfTe1MFMHbtbnvjoDt/s320/IMG-20261123-WA0019(1).jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsWTmuptTnMB2x5ymrpprLL_r6PE8g_-bTMH_BQ4jRAuk_28S5GRWVpObbCP_wsrVq1PnM4AsORonkH6jXr9Mjh9_FT4C2pnnUMfsopDbqFh-I4lPWX6F7OE57pzi7Ud58Ro6HHP4ouw2X8mmIV4XEYQUFb7mSSQ3G-c13E2F4Z3YOZ3Gl_XCTUykI8Uyk/s320/IMG-20261123-WA0019.jpg"
+   ],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_23.html",
+   "id": "n13"
+  },
+  {
+   "title": "الهيئة القومية لضمان جودة التعليم والاعتماد.. نشأة ورسالة ودور في بناء مستقبل التعليم المصري 🇪🇬✨",
+   "date": "2026-11-21",
+   "body": [
+    "🎓🏛️ الهيئة القومية لضمان جودة التعليم والاعتماد.. نشأة ورسالة ودور في بناء مستقبل التعليم المصري 🇪🇬✨",
+    "في ظل التطور المتسارع في منظومة التعليم، أصبحت الجودة ضرورة أساسية لتحقيق التميز، والارتقاء بمستوى المؤسسات التعليمية، وضمان إعداد أجيال قادرة على مواكبة متطلبات المستقبل.",
+    "ومن هنا جاءت أهمية الهيئة القومية لضمان جودة التعليم والاعتماد باعتبارها إحدى المؤسسات الوطنية المعنية بتطوير التعليم، ونشر ثقافة الجودة، ووضع المعايير اللازمة لتقييم المؤسسات التعليمية واعتمادها.",
+    "📜 أولًا: تاريخ إنشاء الهيئة",
+    "تم إنشاء الهيئة القومية لضمان جودة التعليم والاعتماد بموجب القانون رقم 82 لسنة 2006، الصادر في 5 يونيو 2006، لتكون هيئة عامة مستقلة تتمتع بالشخصية الاعتبارية، وتتبع رئيس مجلس الوزراء.",
+    "📌 وصدر القرار الجمهوري رقم 25 لسنة 2007 بإصدار اللائحة التنفيذية للقانون، والتي وضعت القواعد المنظمة لعمل الهيئة وآليات تنفيذ اختصاصاتها.",
+    "🎯 ثانيًا: أهداف الهيئة",
+    "تهدف الهيئة إلى تحقيق مجموعة من الأهداف الاستراتيجية، من أهمها:",
+    "🔹 نشر ثقافة الجودة في المؤسسات التعليمية.",
+    "🔹 وضع معايير قومية لضمان جودة التعليم والاعتماد.",
+    "🔹 تطوير الأداء المؤسسي والتعليمي بصورة مستمرة.",
+    "🔹 دعم المؤسسات التعليمية في إجراء التقويم الذاتي.",
+    "🔹 تعزيز كفاءة العملية التعليمية وتحسين نواتج التعلم.",
+    "🔹 تحقيق الثقة في مخرجات التعليم على المستويات المحلية والإقليمية والدولية.",
+    "🔹 ربط التعليم بمتطلبات التنمية وسوق العمل.",
+    "🔹 تشجيع الابتكار والإبداع والتميز في الأداء.",
+    "🏫 ثالثًا: أهمية الهيئة في تطوير التعليم",
+    "تتمثل أهمية الهيئة في كونها جهة متخصصة تعمل على تقييم جودة المؤسسات التعليمية وفق معايير علمية محددة، بما يساعد على:",
+    "📚 تحسين جودة المناهج وأساليب التدريس والتعلم.",
+    "👨‍🏫 رفع كفاءة المعلمين والقيادات والعاملين بالمؤسسات التعليمية.",
+    "📊 الاعتماد على البيانات والمؤشرات في اتخاذ القرارات.",
+    "🏫 تحسين البيئة التعليمية والبنية التحتية.",
+    "👥 تعزيز المشاركة المجتمعية في تطوير التعليم.",
+    "🌟 تحقيق التحسين المستمر وعدم الاكتفاء بالإنجازات المؤقتة.",
+    "🎓 ضمان جودة البرامج التعليمية ومدى تحقيقها لمخرجات التعلم المستهدفة.",
+    "⚙️ رابعًا: نظام عمل الهيئة",
+    "تعتمد الهيئة في عملها على منظومة متكاملة من الإجراءات والمراحل التي تهدف إلى التحقق من مدى استيفاء المؤسسة التعليمية لمعايير الجودة والاعتماد، وتشمل:",
+    "1️⃣ وضع المعايير القومية للجودة",
+    "تحديد المعايير والمؤشرات التي يجب أن تحققها المؤسسات التعليمية وفق طبيعة المرحلة التعليمية ونوعية المؤسسة.",
+    "2️⃣ التقويم الذاتي",
+    "قيام المؤسسة التعليمية بتقييم أدائها بنفسها، وتحديد نقاط القوة ومواطن الضعف وفرص التحسين، وإعداد خطة واضحة للتطوير.",
+    "3️⃣ إعداد الدراسة الذاتية",
+    "تقديم تقرير شامل يعكس واقع المؤسسة ومدى استيفائها لمعايير الجودة، مدعومًا بالأدلة والشواهد والبيانات.",
+    "4️⃣ المراجعة الخارجية",
+    "تشكيل فريق من المراجعين الخارجيين المتخصصين لزيارة المؤسسة، وفحص الوثائق، ومراجعة الممارسات، ومقابلة المعنيين، والتحقق من مدى تطبيق معايير الجودة على أرض الواقع.",
+    "5️⃣ إعداد تقرير المراجعة",
+    "إعداد تقرير موضوعي يتضمن نتائج التقييم، ومدى استيفاء المعايير، وأبرز نقاط القوة، والجوانب التي تحتاج إلى تحسين وتطوير.",
+    "6️⃣ اتخاذ قرار الاعتماد",
+    "تقوم الهيئة بدراسة نتائج عملية التقييم واتخاذ القرار وفقًا للقواعد والمعايير المنظمة للاعتماد.",
+    "7️⃣ التحسين المستمر",
+    "لا ينتهي دور الجودة بالحصول على الاعتماد، بل يستمر من خلال تنفيذ خطط التحسين، ومتابعة الأداء، وتطوير الممارسات التعليمية والمؤسسية.",
+    "📊 خامسًا: مجالات عمل الهيئة",
+    "تشمل منظومة عمل الهيئة عددًا من القطاعات الرئيسية:",
+    "🏛️ التعليم العالي والجامعات.",
+    "🏫 التعليم قبل الجامعي.",
+    "🕌 التعليم الأزهري.",
+    "📑 الإطار الوطني للمؤهلات.",
+    "📖 التعليم والتدريب المستمر.",
+    "🌟 سادسًا: الجودة ليست مجرد اعتماد",
+    "إن الجودة الحقيقية لا تتمثل في الحصول على شهادة أو اجتياز زيارة مراجعة خارجية، وإنما هي منظومة عمل متكاملة تقوم على:",
+    "✔️ التخطيط الجيد.",
+    "✔️ التنفيذ الفعال.",
+    "✔️ التقييم المستمر.",
+    "✔️ قياس الأداء.",
+    "✔️ تحليل النتائج.",
+    "✔️ معالجة نقاط الضعف.",
+    "✔️ تطوير الأداء بصورة مستدامة.",
+    "💡 الجودة مسؤولية الجميع",
+    "إن بناء مؤسسة تعليمية متميزة يتطلب تعاون الإدارة والمعلمين والطلاب وأولياء الأمور والمجتمع المحلي، والعمل بروح الفريق، والإيمان بأن التطوير عملية مستمرة لا تتوقف عند مرحلة معينة.",
+    "🌱 معًا من أجل تعليم أفضل..",
+    "🏆 معًا من أجل الجودة والتميز..",
+    "🇪🇬 معًا نبني مستقبلًا تعليميًا يليق بأجيال مصر.",
+    "#الهيئة_القومية_لضمان_جودة_التعليم_والاعتماد",
+    "#ضمان_الجودة",
+    "#الاعتماد_التعليمي",
+    "#الجودة_والتميز",
+    "#التطوير_المستمر",
+    "#التعليم_في_مصر",
+    "#رؤية_مستقبلية",
+    "#الجودة_مسؤولية_الجميع 🎓✨"
+   ],
+   "images": [],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_21.html",
+   "id": "n14"
+  },
+  {
+   "title": "زيارة ميدانية تعليمية لمستشفى أبو سلطان 🌟",
+   "date": "2026-11-16",
+   "body": [
+    "🌟 زيارة ميدانية تعليمية لمستشفى أبو سلطان 🌟",
+    "في إطار حرص مدرسة أبو سلطان النموذجية على تنمية معارف الطلاب وربط الجانب التعليمي بالواقع العملي، قام طلاب المدرسة بزيارة ميدانية إلى مستشفى أبو سلطان ، بهدف تبادل الخبرات والمعلومات، والتعرف على طبيعة العمل داخل المستشفى، والاطلاع على الخدمات الطبية ودور الأطقم الطبية في خدمة المجتمع. 🩺👩‍⚕️👨‍⚕️",
+    "🤝 وقد جاءت الزيارة في أجواء من التعاون والتفاعل المثمر، بما يسهم في توسيع مدارك الطلاب، وتنمية الوعي الصحي لديهم، وإكسابهم خبرات ومعلومات جديدة.",
+    "🌹 وذلك تحت رعاية وإشراف:",
+    "👨‍💼 الأستاذ / إبراهيم عوض – مدير المدرسة.",
+    "👩‍💼 الأستاذة / ابتسام جمال – وكيلة المدرسة.",
+    "وبحضور:",
+    "🌷 الأستاذة / سلمى عبدالوهاب – الأخصائية الاجتماعية.",
+    "💐 كل الشكر والتقدير لإدارة مستشفى أبو سلطان وجميع العاملين بها على حسن الاستقبال والتعاون المثمر، والشكر موصول لإدارة المدرسة وكل من ساهم في إنجاح هذه الزيارة.",
+    "✨ مدرسة أبو سلطان النموذجية... تعليم هادف، وخبرات متجددة، وبناء لجيل واعٍ ومتميز. ✨",
+    "✍️ إدارة الصفحة | أدمن أشرف",
+    "#مدرسة_أبو_سلطان_النموذجية",
+    "#مستشفى_أبو_سلطان",
+    "#زيارات_ميدانية",
+    "#التعليم_والحياة",
+    "#معا_نبني_المستقبل"
+   ],
+   "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiug69pNF8eDp_wQtO76FI7HRVp0mDdtO0e1lU3p1F5sq0Qu028ciWTjNNk3L8g9e1KDg1fGHeVIpdJ5PuuqqFOmWYDU0FnJ8MUKwTOtXcL09-4egQj2fwl9eElM1Y5rO0nUrGc97tRbHq5mzZTXOQ-Rk5jUL_p5O-ajOIub3i3xQdDxX38h7S6NvrM2tI2/s320/IMG-20261116-WA0028.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9o8S2GE6V05XyOwaMxenGAvLz6fvcO0R62yes2t14_h4rGXkLLJfVwWt69eQUEoxsOQHG6TaxU5XUKmSWlGzRVJ1hqBMr4PXgIuYvGc0lluoyEfn1XjjSI8a85etlB8iOXd4z8rAI_wvj73tdkxJjF_f556IsOXKTwxBCeayx0GjOBf7_h9-2lkfBsNfW/s320/IMG-20261116-WA0025.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhS3-5x8LHfcjJCTz6IjH0gwe3j-nzMUDHcwH_hvlUVak16WVFXFtxVfWwdebDtoomPCAlxt7GFINZzDkaCB5bgwwx7K2XK1ZdIRDD3QK6ND462sAYDXhywF7wWnINAt_YuapTeDdFctdV-ptyWUjIFYVmWzqroCBSiD3uI24Zpq5gp2N68sQEa8BwfOZdU/s320/motion_photo_3198343970544005708.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZoc2PBHaPw3GJS1N8vDezxcI0xTE4JnhimKof8V1KzZanJ79LG5YZS8pknceir0FcyQMvjs9e3MHfpi_QuEha3cuQeItzRhwwt2fPLWLKlPKjKN52QzJLDWyDp0PpfYjJtlVJ_VqV_GF3v5Y48HSk6dcKdq10UsYNAnbuhBY6R2-N8K0za84U4DIOH3NZ/s320/motion_photo_6691079709603657861.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIkhNf9Bj-dScnnNjcvUyqPMxT3SI-i-2XjmfxDmdExjgVqmI7d2I7p4IEBAsaR6DwWzX0YHOvJR750aAK2hSevhtn2JMgmeOIqrH61LGcVaoJ516bjaTiYKE_sJxKgmbyrGPVMUCMfWrEztve7YUEkMOYv1eQgVJRVP843I5xRPlShBW3-_AewOnZtge6/s320/IMG-20261116-WA0030(1).jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS4axnZmQkBtJxaPNObGs4EJGZxIvZBXqVyy7XdJ_foF3xKCMYQkHu76Cr3PZSx8S7w5bxwMe1qgqmHq40lcwzjOkW9ymwgrD2AkohA79vWVcq0nJ-0XHugMND1ZMPKSuejrK4OdwltmoEIVoG4Gnk61vtk1Thm0kNhs1F9kEKSU2t7PTQBSDY_QR-1e4K/s320/IMG-20261116-WA0030.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNiJvRVw2ywmv7BL4_S1hO0IGt2bVqqEmviZLTNAQpORwl4ma9_mg6HfuXkS3nz5rDQvZ1PFCfebeCtLbo1BFkkWIte0UwDUdzOnUOsFhsQC6ebwmAxhaGz06LZoaN2eZFYPvMgUkPvkOLn4wFuP8WxaLFOzLcANoOi4HBCxk0HWhF4JUYb6SJpNg__CfB/s320/IMG-20261116-WA0025.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25kfd0SUoGUoi2cuQhUlK_HkHubPFCbGtqCrZctPm_GVV_N8Cjyl4Z26acTrJEVhyphenhyphenPaSvaskACtlYYrKXgW0WNhGq0bPDrlXqX_6fpVTWkgXbt1xZiz4jKxgdF2UM3wBfuxAup52pFbUmGTdsxfkwtgIFvIjNIn3aok4OIXA_mPLTjtSdjNnRJV6scxqN/s320/IMG-20261116-WA0027.jpg"
+   ],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_16.html",
+   "id": "n15"
+  },
+  {
+   "title": "مدرسة أبو سلطان النموذجية زيارة ميدانية لطلابها إلى الشؤون الاجتماعية",
+   "date": "2026-11-16",
+   "body": [
+    "🏫✨ في إطار تبادل الخبرات وتعزيز التواصل المجتمعي ✨🏫",
+    "🌟 في أجواء يسودها التعاون والتعلم وتبادل المعرفة، نظّمت مدرسة أبو سلطان النموذجية زيارة ميدانية لطلابها إلى مديرية الشؤون الاجتماعية ، بهدف تبادل الخبرات والمعلومات، والتعرّف على طبيعة العمل والخدمات المقدمة، بما يسهم في توسيع مدارك الطلاب وربط الجانب التعليمي بالواقع العملي. 🤝📚",
+    "🎯 وتأتي هذه الزيارة تحت رعاية:",
+    "👨‍💼 الأستاذ / إبراهيم عوض – مدير المدرسة.",
+    "👩‍💼 الأستاذة / ابتسام جمال – وكيلة المدرسة.",
+    "👩‍🏫 وبحضور الأستاذة / سلمى عبدالوهاب – الأخصائية الاجتماعية.",
+    "🌹 كل الشكر والتقدير لكل من ساهم في تنظيم هذه الزيارة، ولكل القائمين على استقبال الطلاب، متمنين لأبنائنا دوام التوفيق والتميز، ومزيدًا من الزيارات الهادفة التي تثري خبراتهم وتنمّي معارفهم. 🌹",
+    "💡 مدرستنا لا تكتفي بالتعليم داخل الفصول، بل تصنع فرصًا للتعلم واكتساب الخبرات من أرض الواقع.",
+    "📸 إدارة مدرسة أبو سلطان النموذجية",
+    "✍️ Admin / أشرف"
+   ],
+   "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMM1FViWpG4xHTo7ifmw3dmP9ORCUOmwn8nGWe4clVQ674um2_AChAP-tT2-x_kwaT-ercETlPLxPhDz8dK0AWtFoodVc378SfzkFRmQM23MWy9aX7scpenftaZTu9DeadA7k9377oCZ6qv89O9-6mAffh3-SKbkkK6XUMuivJJlZeVFYhHVcsjfrHtFue/s320/motion_photo_6843722230153147058.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrYlY_-ir2HfgQwXvyMuGyrROyjq6HV_vF8WRyaIzc1IJgOebtJVmowYurCsKocrlWiBEM-YztfDPRgQd-vtZOIawO4Rhb36Lu1vNTi2TLYbU03b6HdMCljb4McN4Dwbr8_GEiicUbm2oydc0IVUC4RdZZoI-FgzjXoywwaZqAul_wKiQ2R0vHubIHUNKx/s320/motion_photo_4156384786827726062.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiH9B6xJZJ5jLeaJ7LfHR5Lpgze00XiiCBrRXpUMJZtEDhdfHgEohyTh8mIpj01TUbSK_4IrbUsQItcGJa0IVyTpjMjpqylQ-9AA6AAMG0cCwcfkuHFWLAsHOs_yz2klGBsFBFjACxG1mz3fHBcfsRx2tYPNV0T-OSceGzhy88IaojX5TtAFSWC1XESUWvY/s320/motion_photo_4514264617981534037.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZM1YiX5-6qFE_nRimcvxJ-ygBO1t-swNPR19j7E6VWTc0o_HxVNLubGCwdBdP-hEVYIia1KyLpbVBwYMgG55TiyJP_zD8d3mrlYQVj34edFFRQn-zekFlRbRyO6yKy48e5eCzHPNc6sRYfsq_jrFOCmQYpZeU1tBTC7WDzKcj8-wb34jOElwrVLE0EeE/s320/IMG-20261116-WA0026.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEio3u7b8LmDlvbAoXbCz_SfqRW6v5VyzuP7Qblw4A-fU3Cyln9zgCfZpQAZT0VkvLRvwelR-5A8FIaBUiqN9VeQ2TdpX5VIpcgy6eFKghxEaAnygy55xagqn6Z9jMiPAHBCgnjOMQp7hJ23oWR7YgCfYgcO9HuohLvj4yYyYfIg2LcqjxHCog0Xh3PxZPVJ/s320/motion_photo_71854186855306563.jpg"
+   ],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_980.html",
+   "id": "n16"
+  },
+  {
+   "title": "مدرسة ابوسلطان النموذجية تفوز بالمركز الاول بدورى المدارس",
+   "date": "2026-11-16",
+   "body": [
+    "🏆⚽ ألف مليون مبروك لأبطال مدرسة أبو سلطان النموذجية ⚽🏆",
+    "🎉 بكل فخر واعتزاز، نتقدم بخالص التهنئة لفريق كرة القدم بمدرسة أبو سلطان النموذجية، بمناسبة الفوز بالمركز الأول 🥇 في دوري المدارس على مستوى قسم أبو سلطان .",
+    "👏 إنجاز رائع ومستحق، يعكس روح التعاون والإصرار والعزيمة والروح الرياضية العالية التي تحلى بها أبطالنا.",
+    "🥇 المركز الأول عن جدارة واستحقاق.",
+    "🚀 والصعود إلى التصفيات على مستوى إدارة فايد التعليمية.",
+    "🌟 كل الشكر والتقدير للطلاب الأبطال، وللجهاز المشرف على الفريق، ولكل من ساهم في تحقيق هذا الإنجاز.",
+    "💪 تمنياتنا لأبطالنا بمزيد من الانتصارات والتألق، ورفع اسم مدرستنا عاليًا في التصفيات القادمة.",
+    "❤️ مدرسة أبو سلطان النموذجية... دائمًا في المقدمة.",
+    "👏🏆 مبروك يا أبطال... والقادم أفضل بإذن الله!",
+    "✍️ أدمن / أشرف الطاهر"
+   ],
+   "images": [],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_108.html",
+   "id": "n17"
+  },
+  {
+   "title": "رؤساء هيئة قناة السويس. عبر التاريخ وصناع امجاد المجرى الملاحي",
+   "date": "2026-11-16",
+   "body": [
+    "منذ انطلاق أعمال حفر قناة السويس وحتى اليوم، تعاقب على رئاسة الهيئة عدد من الشخصيات التي ارتبطت أسماؤها بمراحل مهمة من تاريخ هذا المرفق الملاحي العالمي، الذي يمثل أحد أبرز شواهد التاريخ المصري الحديث، وشريانًا حيويًا لحركة التجارة والملاحة الدولية.",
+    "وبمناسبة ذكرى افتتاح قناة السويس في ١٧ نوفمبر ١٨٦٩، نستعرض أسماء رؤساء هيئة قناة السويس، بدايةً من فترة الامتياز الأجنبي وإدارة شركة القناة، مرورًا بمرحلة التأميم عام ١٩٥٦، وصولًا إلى قيادتها الحالية.",
+    "أولًا: رؤساء شركة قناة السويس قبل التأميم",
+    "تعاقب على إدارة شركة قناة السويس خلال الفترة السابقة على التأميم عدد من الرؤساء، وهم :",
+    "فرديناند دي لسبس: من عام ١٨٥٨ حتى عام١٨٩٤.",
+    "جولزجيشار: من عام ١٨٩٤ حتى عام ١٨٩٦.",
+    "أوجست دارمبير البريك : من عام ١٨٩٦ حتى عام ١٩١٣.",
+    "شارلز جونار: من عام ١٩١٣ حتى عام ١٩٢٧.",
+    "لويس دي فوجيه: من عام ١٩٢٧ حتى عام ١٩٤٨.",
+    "فرانسوا شارل رو: تولى المنصب في ٨ أبريل ١٩٤٨، واستمر حتى تأميم قناة السويس.",
+    "ثانيًا: رؤساء هيئة قناة السويس بعد التأميم",
+    "مع إعلان الرئيس الراحل جمال عبد الناصر تأميم شركة قناة السويس في٢٦يوليو ١٩٥٦، بدأت مرحلة جديدة في تاريخ القناة، انتقلت فيها إدارتها إلى الدولة المصرية، وتولى قيادتها عدد من الشخصيات الوطنية، وهم:",
+    "الدكتور محمد علي بهجت: أول رئيس لهيئة قناة السويس بعد التأميم، وتولى المنصب في ٢٦ يوليو ١٩٥٦ حتى ٩ يوليو ١٩٥٧",
+    "المهندس محمود يونس: من ١٠ يوليو ١٩٥٧ حتى ١٠ أكتوبر ١٩٦٥.",
+    "المهندس مشهور أحمد مشهور: من ١٤ أكتوبر ١٩٦٥ حتى ٣١ ديسمبر ١٩٨٣.",
+    "المهندس محمد عزت عادل : من أول يناير ١٩٨٤ حتى ٣١ ديسمبر ١٩٩٥.",
+    "الفريق أحمد علي فاضل: من ٢٢ يناير ١٩٩٦ حتى ١١ أغسطس ٢٠١٢.",
+    "الفريق مهاب مميش: من ١٢ أغسطس ٢٠١٣ حتى ١١ أغسطس٢٠١٩.",
+    "الفريق أسامة ربيع: تولى رئاسة الهيئة في ١٢ أغسطس ٢٠١٩، وما زال يتولى المنصب حتى الآن.",
+    "وعلى مدار هذه المسيرة التاريخية، لم تكن رئاسة هيئة قناة السويس مجرد منصب إداري، بل كانت مسؤولية وطنية ارتبطت بإدارة أحد أهم الممرات الملاحية في العالم، والحفاظ على مكانة القناة ودورها الاستراتيجي في خدمة حركة التجارة الدولية والاقتصاد المصري.",
+    "ومنذ حفر القناة وافتتاحها، مرورًا بتأميمها وعودة إدارتها إلى السيادة المصرية، وصولًا إلى مشروعات التطوير والتحديث، تظل قناة السويس شاهدًا على تاريخ طويل من العمل والتحديات والإنجازات، ورمزًا لإرادة المصريين وقدرتهم على حماية هذا الشريان الملاحي العالمي وتطويره."
+   ],
+   "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRRSU_poAH31wV0Qc8yfW9PuDA6Sdh07HFOX3lhATZnehYuPNRQe-CtNuI5Lm8L9rOEG8zkrwMFU6dZHojgjGzOlBGjwpq60OIp9Sq2l8Hmm5PDQFVdVxitaOsf2Ml1hIvqKs6yk61LKwcm8hyphenhyphennn8bOmNd-5ScC5lVULxS4afXjLUe7vKftYYJ4gcup5ll/s320/FB_IMG_1794850789418.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiq6nNqsu55Wfq-JctKeLtC1RJkSUI_MdMKJskcywH8RBHLlXeJ8YmHvYp1srmtlVIcbApqCRagSYBka-zizGlng35Z_xwUjxus2nEblVaOTmRIm5Zl0m_8ziayPG9Nv1-49HqDG-yaJBxFrM5oYBnaVvLZDPtHPe8uyublmnUF1iftnvp_BxG2zJeVhuAa/s320/FB_IMG_1794850798264.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKtpg1eQlA9p8KZl4mawyrwyO4hHE11VEaF30qLmRCduJuVUwq9UBhEaPsF8PnNO83leTagsLPZxQf4k_8g98uykkZ7JXXCqCMBgRxTqsfJqW076whJ5_d5xkYCPiWF6umX5arAmBMPF2tMAQ1RaH6vADsNXTb9xUaO6CeAsCh6OmKMkKeOWZuWFJ5-BjP/s320/FB_IMG_1794850800420.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhK6TrAlUbrCp9qSO-TY9XH6wxSVDE1ye7CWc_qDaghjILfTjXvYZKiv47Z9ZzajcYFI_Emhc-3kiQgrlEkSr7MNWXFhyphenhyphenviLlnejCf8QAi_NEdzDXoKoRoUcCrsv47dIQ_IpoPOXfzeMQaSeTxpSnAtpYI4Kn20grMqGM-MRjErNu9uqrdDE-OY6ER84cb3/s320/FB_IMG_1794850802508.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSGQ8rBsOETn4-_1n6wU_-jBnghjQdwFGiTThM2k1X7ihgAr5F96y4J_r4VMMjWlc8he58n88yErJGg-eSWKWv_v3oGRdnD-3Fi_UuGT0-GLtMkp0Z3JMbCpTe3w9LnMXCt6CY2Sbftdcq9OHBqBPKe1j20ZvDEOXEZ7nXQYLd_woaKnszVYbgVhyDJXEu/s320/FB_IMG_1794850804697.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9JGr6zabPTp_jfkzEPtAsHU10T-q6MCAqoCuClkfbBfSdmQvip1DrnKXMb05wvdzO0W2GTVEMj9lMxBLi69uYhIMCFhKrNRzQgcP_QKOvFLFPHCeTR_tRd4G0QdxXP7fXAq-D7zc6-78dETGuNlX9HJO9yeDK68ZraPVNEda6l4GoS-np3NpCUFkX4Jca/s320/FB_IMG_1794850806869.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfoGNtuwHTlOlsz_3NW0fD0rQXUUOsilAKbqUPojoVF1lo8dNrPc9YKWkeOgWolATC4ToQOe04bsqM6QpbA4GW-JNZgoMvU9tFzdBh9zeZFJFrpz_KebSB-I5qZpUqgmFXFXelmjWGNJuhKT8ujSSOXPsOTMZuUws8BdsNUCdmPf5KE-8VihMz6JSXTMCY/s320/FB_IMG_1794850809478.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0KQeQ38i4mAPvKbIRLl4b4MQnpBdc6ZVfyQGWTv45L8AG6bACx6jckdn7ZNHRtyD7a1D5RsrKQ5I7JhPeVJD13iuejo_TQUxZmQcGAMv2DzUxC-go3LSHbvATWhkonT3pcMgRUBoC5JbII5Qr9gL6qfSedPvhTaAQTWfYfbVCmOXac5hhTtTN_aax5v39/s320/FB_IMG_1794850811999.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOdo-U5OJjd48f9xQXkL8ZxAsV0mjPLhBCw-0H545saF9EhEetjMCxYgi7dL3tGHTJCLELH4BC5MtSqRBUqcEXIFqfsRQyUF-7lqwZrCJIUS02pUK7trBtnYkRCwXBbmHQPOUBe0KY55eFZxTCV-os5P60xdpin3xvDvI8MqwhqLtzcFYKWGLnBnOAuX_2/s320/FB_IMG_1794850814422.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdxeySr7ZyZIl-8SnR3xbBrhSFsTojbfwcPRLfA74rG_nDqtVPL98y3aCAGQHC1ptXjDQ-Eeyy_v-7m60s1HPotKB3qhwAW430DCw4jTVkkvrD1Ndk_HLuwIR3oWLr5OusgXw1V6-geeFUm9yz0WBwj2g4GS0FI2pNbrPtJRkrQFwsaia9-deCHODU5riZ/s320/FB_IMG_1794850816861.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhl9ai9r4ixWr7xoYNsKxv4bW07AEUKVNMNV1A5X-nEsNIVp1md0Xq8P5B2KtJSJlIAue51pOIGp5SuKYG2ADSkgjPpH_9bgKWukSIHjrtABmJPpi6AeB3n7lsMODmdiQZ9HN2kOAWoyuMkAMTozudSN0enxxHRqzvpbvAUVBxow1pVG3sb0QubozIT6HZx/s320/FB_IMG_1794850819451.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzHtA_OIYr2q4l42U64-AN8IunjtGXrHgp5L1V-i1i5KJex1xHzqoYVVWOD9SrW41T2A6O7N7B5JWkF5_W3K1BXQEsE9AWZFdCsI3cz_-8CTwx5-nrH0K46qlpfXCODxW4C2D-348cdtaYtOU7deQV_5YgAs04RSXO9tjlihPJx0dLmkmZYINkU9_FGlCB/s320/FB_IMG_1794850821792.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuFfMW13cFxlKEfpDkxyTzgeeUACDWKxipeA6qI61Ckq2_4cd_x4PK8T9NuTsZ6czigMWydeq3dUikFqnvJnJJEqDp_v-QH0SQVg7dkscv6b6OVhA_wq8INnVODRBdRi21NNPnBKh7V4aaXvn9wnGEobyRTUvABtmDmE8sYhk9LfrtWZVKKer77tOW5jOg/s320/FB_IMG_1794850824197.jpg"
+   ],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_331.html",
+   "id": "n18"
+  },
+  {
+   "title": "إتاحة الالتحاق بدورة الأكاديمية العسكرية للمعلمين",
+   "date": "2026-11-15",
+   "body": [
+    "🔴 هام وعاجل | إتاحة الالتحاق بدورة الأكاديمية العسكرية للمعلمين",
+    "استجابةً للإقبال المتزايد من المعلمين الراغبين في الالتحاق بدورات الأكاديمية العسكرية، وحرصًا على إتاحة الفرصة أمام الجميع، وترسيخًا لمبدأ تكافؤ الفرص، وتحقيق أعلى معايير النزاهة والشفافية؛",
+    "تُعلن الإدارة المركزية لشئون المعلمين عن فتح باب التسجيل للالتحاق بدورة الأكاديمية العسكرية، أمام المعلمين القائمين على رأس العمل، من شاغلي وظائف:",
+    "▪️ معلم.",
+    "▪️ معلم أول.",
+    "▪️ معلم أول (أ).",
+    "وذلك لإتاحة الفرصة أمام المعلمين الراغبين في الالتحاق بالدورة، وفقًا للضوابط والإجراءات المنظمة.",
+    "📌 على الراغبين في الالتحاق التسجيل من خلال ملء النموذج الإلكتروني (الفورم) التالي:",
+    "https://forms.cloud.microsoft/r/6H7EgympCU",
+    "#وزارة_التربية_والتعليم_والتعليم_الفني",
+    "#الإدارة_المركزية_لشئون_المعلمين",
+    "#الإدارة_العامة_للشئون_الوظيفية_للمعلمين"
+   ],
+   "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlpC-ZN7jgbMFAG44xqwSf8yO_I27dDg8ScW5iAA6S7GxiZ_GikrzfQoJW1NhahDVOvmrJTT98WlNfymgiLSR0IIyAXS207RL5RNfUgQGEF0wyWalHfVGpbVEFVDSqf_67eTUjgHa5Pxm1-cdJVDZyLCx6dtwaLdO3m1zHbTtLIQnKzTOEizerPY2LnpAW/s320/FB_IMG_1794770166023.jpg"
+   ],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_15.html",
+   "id": "n19"
+  },
+  {
+   "title": "مدرسة ابوسلطان ترحب بكم 💙",
+   "date": "2026-11-14",
+   "body": [
+    "🌹✨ أهلاً وسهلاً بكم في عالمنا التعليمي الرقمي ✨🌹",
+    "🏫💻 مدرسة أبو سلطان النموذجية ترحب بكم 💻🏫",
+    "يسعدنا ويشرفنا استقبالكم عبر موقعنا الإلكتروني على شبكة الإنترنت، ليكون نافذتكم للتواصل مع المدرسة، والتعرف على أحدث أخبارنا وفعالياتنا وأنشطتنا التعليمية والتربوية. 📚🎓",
+    "🌐 من خلال موقعنا الإلكتروني نفتح لكم أبواب المعرفة والتواصل، ونضع بين أيديكم كل ما هو جديد، إيمانًا منا بأهمية التحول الرقمي وتوظيف التكنولوجيا في تطوير العملية التعليمية.",
+    "🤝 نسعد بزيارتكم وتفاعلكم، ونتطلع دائمًا إلى تقديم الأفضل لأبنائنا الطلاب وأولياء الأمور وجميع أعضاء مجتمعنا التعليمي.",
+    "💙 مدرسة أبو سلطان النموذجية",
+    "🌟 معًا نحو تعليم أفضل... ومستقبل أكثر إشراقًا 🌟",
+    "📲 زورونا عبر موقعنا الإلكتروني، فنحن سعداء بوجودكم معنا.",
+    "#مدرسة_أبو_سلطان_النموذجية",
+    "#التعليم_الرقمي 💻",
+    "#التحول_الرقمي 🌐",
+    "#معًا_نصنع_المستقبل 🚀",
+    "صفحتنا على الفيس بوك"
+   ],
+   "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-YHhx2CqXLzHSGMy4RMtoRA1adl3FEUEWauF-KjzCnOjBydlxm30W62XwBn9T62dtRWMY5DUk7RtFe1UJO9LMvcdQ-9W9-RZieAgmEMqtDWowrT40iiqWK8VUGALjz-4xdjY4mMaiY1OOAY3B1Djj8KM5945lWE089ZitwduL3rW-5riQ73Hhe60MTyaX/s320/1.jpg"
+   ],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post.html",
+   "id": "n20"
+  },
+  {
+   "title": "البطاقة التعريفية والتاريخية: مدرسة أبو سلطان النموذجية الابتدائية🇪🇬",
+   "date": "2026-11-14",
+   "body": [
+    "البطاقة التعريفية والتاريخية: مدرسة أبو سلطان النموذجية الابتدائية",
+    "​تُعد مدرسة أبو سلطان النموذجية الابتدائية المشتركة من الصروح التعليمية الرائدة التابعة لإدارة فايد التعليمية بمحافظة الإسماعيلية. أُسست المدرسة عام 1994 لخدمة أبناء قرية أبو سلطان والمناطق المجاورة، وساهمت على مدار أكثر من ثلاثة عقود في تخريج أجيال متعاقبة وتقديم خدمات تعليمية وتربوية ومجتمعية متميزة بالمنطقة.",
+    "​ البيانات الأساسية للمدرسة",
+    "​ اسم المدرسة: مدرسة أبو سلطان النموذجية الابتدائية المشتركة.",
+    "​ التبعية الإدارية: إدارة فايد التعليمية - مديرية التربية والتعليم بمحافظة الإسماعيلية.",
+    "​ تاريخ الإنشاء: 22 سبتمبر 1994.",
+    "​ تاريخ بدء العمل والدراسة: 1 أكتوبر 1994.",
+    "​ العنوان: قرية أبو سلطان - منطقة المحطة / شارع المستشفى - مركز فايد.",
+    "​ القيادة المدرسية ولوحة الشرف",
+    "تعاقب على قيادة المدرسة منذ تأسيسها نخبة من التربويين الأفاضل الذين أسهموا في إرساء دعائم العملية التعليمية والارتقاء بمستوى المدرسة"
+   ],
+   "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcc_NIK0jktnm_9Ws5boQATqXjY2Nce-9RLzZ_VYPzXmXxiPFz9xi4ckwWb_jBmUoj43V3jXKtXWqduatBpMIG7iNNBNExudzZstrm3C-QoHvBRw9s0NMtg2t6PZUd0T40A9FvYNTOZgTy2kfs0UvtS6gpejZkv78j_x6_0hFiWYNu65hBXLr1Ssraqgvp/s320/1794666106585.jpg"
+   ],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_14.html",
+   "id": "n21"
+  },
+  {
+   "title": "رؤيتنا ورسالتنا – مدرسة أبو سلطان النموذجية المشتركة",
+   "date": "2026-11-14",
+   "body": [
+    "🏫🌟 رؤيتنا ورسالتنا – مدرسة أبو سلطان النموذجية المشتركة",
+    "💙 رؤيتنا 💙",
+    "🎯 «متعلم متميز خُلقيًا وعلميًا، منتميًا لوطنه، مواكبًا للعصر».",
+    "نسعى إلى إعداد جيل متميز يمتلك العلم والأخلاق، ويعتز بوطنه، ويواكب متطلبات العصر والتطور التكنولوجي. 🌍📚",
+    "🎓✨ رسالتنا",
+    "انطلاقًا من رؤيتنا التربوية والتعليمية، نعمل على تحقيق رسالتنا من خلال مجموعة من الأهداف:",
+    "1️⃣ غرس القيم الأخلاقية 🌹",
+    "في نفوس المتعلمين، وتعزيز السلوكيات الإيجابية والقيم النبيلة.",
+    "2️⃣ توفير بيئة تعليمية آمنة ومحفزة 🏫",
+    "تدعم مهارات الابتكار والإبداع والتفكير النقدي لدى المتعلمين. 💡🧠",
+    "3️⃣ تطوير المهارات الأكاديمية والتكنولوجية 💻📖",
+    "للمتعلمين بما يواكب متطلبات العصر الحديث.",
+    "4️⃣ تنمية روح الولاء والانتماء للوطن 🇪🇬❤️",
+    "لدى المتعلمين وتعزيز حب الوطن والمحافظة على مقدراته.",
+    "5️⃣ التنمية المهنية المستمرة 👩‍🏫👨‍🏫",
+    "لجميع العاملين بالمدرسة، والارتقاء بمستوى الأداء المهني والتعليمي.",
+    "🌟 معًا نحو تعليم متميز... وأجيال واعدة... ومستقبل أفضل.",
+    "💙 مدرسة أبو سلطان النموذجية المشتركة",
+    "📢 إدارة فايد التعليمية",
+    "🌹 رؤيتنا هدفنا، ورسالتنا طريقنا نحو التميز والإبداع.",
+    "#رؤية_ورسالة_المدرسة #مدرسة_أبو_سلطان_النموذجية #إدارة_فايد_التعليمية #التميز_التعليمي #الجودة_التعليمية #التعليم_في_مصر"
+   ],
+   "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCsbIsE0l995yOTNML51U-jCeV7uqRP8IGtSIIKT4mef9QkYEeyxJAg8V_d8xxjGutKBuJLcc8vQmjX4hxgP5v98LDpIAwxv5NZJxlzqox_CBaJZJwlZ6IgC9P_SZfVY6JVLvHXNrLf1ptUQnKdTP8HI8wSP-UnE6EdIK6hkH2qD_-FqtSQY6Ast_47aGT/s320/file_00000000d01c8246bb17dee76eee6c47.png"
+   ],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_628.html",
+   "id": "n22"
+  },
+  {
+   "title": "مواعيد امتحانات الترم الأول 2027 لجميع المراحل التعليمية والإجازة وبداية الترم الثاني",
+   "date": "2026-11-14",
+   "body": [
+    "🎓📚 أعلنت وزارة التربية والتعليم والتعليم الفني عن مواعيد امتحانات الفصل الدراسي الأول لعام 2027، ومواعيد إجازة نصف العام الدراسي، وكذلك موعد بداية الفصل الدراسي الثاني.",
+    "📌 إليكم جدول المواعيد وفقًا للتفاصيل الواردة :",
+    "📝 أولًا: مواعيد امتحانات الترم الأول 2027",
+    "🔹 صفوف النقل:",
+    "📅 من السبت 9 يناير حتى الخميس 14 يناير 2027.",
+    "🔹 الشهادة الإعدادية:",
+    "📅 من السبت 16 يناير حتى الخميس 21 يناير 2027.",
+    "🔹 امتحانات الجامعات:",
+    "📅 من السبت 2 يناير حتى الخميس 21 يناير 2027.",
+    "🌴 ثانيًا: إجازة نصف العام الدراسي 2027",
+    "🏖️ تبدأ إجازة نصف العام الدراسي:",
+    "📅 من السبت 23 يناير حتى الخميس 4 فبراير 2027.",
+    "🏫 ثالثًا: موعد بداية الترم الثاني 2027",
+    "📚 تبدأ الدراسة بالفصل الدراسي الثاني يوم:",
+    "🗓️ السبت 6 فبراير 2027.",
+    "📣 تنويه هام للطلاب وأولياء الأمور",
+    "⚠️ تتولى المديريات والإدارات التعليمية إعلان الجداول التفصيلية للامتحانات وفقًا لطبيعة كل مرحلة دراسية.",
+    "📌 ننصح جميع الطلاب بمتابعة الإعلانات الرسمية الصادرة عن المدارس والإدارات التعليمية لمعرفة جداول الامتحانات النهائية.",
+    "🌟 مع أطيب الأمنيات لجميع أبنائنا الطلاب بالنجاح والتفوق والتميز.",
+    "💙 إدارة فايد التعليمية",
+    "🏫 الصفحة الرسمية لمدرسة أبو سلطان النموذجية المشتركة",
+    "📲 تابعونا باستمرار لمعرفة أحدث أخبار التعليم ومواعيد الامتحانات والإجازات وكل ما يهم الطالب وولي الأمر.",
+    "#مواعيد_امتحانات_2027 #امتحانات_الترم_الأول #إجازة_نصف_العام #الترم_الثاني_2027 #وزارة_التربية_والتعليم #إدارة_فايد_التعليمية #مدرسة_أبو_سلطان_النموذجية"
+   ],
+   "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0CUeCwEU8wqdtWMijLpYOiUTxspQsKqswUZ558MVeUjXdiD5zgQpbhbs5z0myMX1sbKY-JUtOjRbSdySROodtOnghvHgla9T3od-W0CAcbYHFTzwE82vVrj4TnfPjtoWRxh6HTQMqEmcuWpIDPwHrJb7kpOxbrfQ4jbJjN0eQV_1F0X9NO3HD7B_t63sM/s320/file_000000005cc48246913b5b5a11cf0349.png"
+   ],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/2027.html",
+   "id": "n23"
+  },
+  {
+   "title": "لا للتنمر... نعم للمحبة والاحترام ❤️",
+   "date": "2026-11-14",
+   "body": [
+    "🚫 لا للتنمر... نعم للمحبة والاحترام ❤️",
+    "🏫 مدرسة أبو سلطان النموذجية المشتركة",
+    "🌟 انطلاقًا من حرص مدرستنا على توفير بيئة تعليمية آمنة ومحفزة، يشارك جميع المعلمين والمعلمات والطلاب والطالبات في نشر ثقافة التسامح والمحبة والاحترام، ومناهضة جميع أشكال التنمر.",
+    "🚫 معًا نقول لا للتنمر!",
+    "💔 التنمر ليس مزاحًا... بل سلوك يؤذي الآخرين ويترك أثرًا سلبيًا في نفوسهم.",
+    "🤝 رسالتنا للجميع:",
+    "👩‍🏫 المعلمون والمعلمات:",
+    "🌹 كونوا قدوة في الاحترام والتسامح، وازرعوا الثقة والمحبة في نفوس الطلاب.",
+    "👦👧 الطلاب والطالبات:",
+    "💙 احترموا بعضكم بعضًا، وتقبلوا الاختلاف، ولا تسخروا من الآخرين أو تؤذوا مشاعرهم.",
+    "🛡️ كيف نحارب التنمر؟",
+    "1️⃣ نحترم الآخرين مهما اختلفوا عنا.",
+    "2️⃣ نرفض السخرية والإهانة والألقاب الجارحة.",
+    "3️⃣ نساعد زملاءنا ونقف بجانب من يتعرض للتنمر.",
+    "4️⃣ نبلغ المعلم أو إدارة المدرسة عند مشاهدة أي سلوك تنمري.",
+    "5️⃣ ننشر المحبة والتعاون والصداقة بين الجميع.",
+    "💚 شعاراتنا:",
+    "🌈 أنا ضد التنمر.",
+    "❤️ الكلمة الطيبة صدقة.",
+    "🤝 الاختلاف لا يفسد الاحترام.",
+    "🌹 قوتنا في أخلاقنا.",
+    "🕊️ مدرستنا بيتنا الثاني... فلنجعلها آمنة للجميع.",
+    "📢 معًا... معلمون ومعلمات وطلاب وطالبات",
+    "💪 يدًا بيد من أجل مدرسة بلا تنمر، مليئة بالحب والاحترام والأمان.",
+    "🏫 مدرسة أبو سلطان النموذجية المشتركة",
+    "💙 إدارة فايد التعليمية",
+    "✨ لا للتنمر... نعم للأخلاق... نعم للإنسانية... نعم لمدرسة آمنة للجميع.",
+    "#لا_للتنمر #معا_ضد_التنمر #مدرسة_بلا_تنمر #التسامح_والاحترام #مدرسة_أبو_سلطان_النموذجية #إدارة_فايد_التعليمية #بيئة_تعليمية_آمنة"
+   ],
+   "images": [],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_577.html",
+   "id": "n24"
+  },
+  {
+   "title": "الهيكل التنظيمي لمدرسة أبو سلطان النموذجية ✨🏫",
+   "date": "2026-11-14",
+   "body": [
+    "📚 العمل المؤسسي الناجح يبدأ بتنظيم متميز وتعاون مثمر 🤝",
+    "في إطار الحرص على تطوير منظومة العمل المدرسي، وتحقيق أعلى مستويات الجودة والتميز في الأداء، نستعرض الهيكل التنظيمي لمدرسة أبو سلطان النموذجية ، والذي يوضح توزيع المهام والمسؤوليات بين القيادات والعاملين بالمدرسة.",
+    "👨‍💼 مدير المدرسة: إبراهيم محمود عوض",
+    "👩‍💼 وكيل المدرسة: ابتسام جمال عبدالقوي",
+    "🌟 ويضم الهيكل التنظيمي مختلف الأقسام والمسؤوليات:",
+    "📌 المعلمون",
+    "📌 الأخصائي الاجتماعي: سلمى عبدالوهاب",
+    "📌 الجدول المدرسي: فاطمة حامد",
+    "📌 الأمن والسلامة: شكري عبدالكريم",
+    "📌 المنسق الصحي: إيمان حسن",
+    "📌 رياض الأطفال: سهير زكي",
+    "📌 شؤون العاملين والطلبة: ماجدة ماجد",
+    "📌 التطوير التكنولوجي: أشرف الطاهر",
+    "📌 الوحدة المنتجة: فاطمة عبدالصبور",
+    "📌 منسق الجودة: سمر عبدالله",
+    "📌 مسؤول التغذية: أمنية إبراهيم",
+    "📌 وحدة التدريب: زينب موسى",
+    "📌 العلاقات العامة والإعلام: ابتسام جمال",
+    "📌 مسؤول الدمج: إسراء مصطفى",
+    "💙 إن تكامل الأدوار وتضافر الجهود وروح الفريق الواحد هي الركيزة الأساسية لبناء بيئة تعليمية آمنة ومحفزة ومتميزة.",
+    "🌹 خالص التقدير والاحترام لجميع أعضاء هيئة التدريس والعاملين بالمدرسة، تقديرًا لجهودهم المخلصة وعطائهم المستمر.",
+    "🎯 معًا من أجل تعليم أفضل ومستقبل أرقى لأبنائنا.",
+    "#مدرسة_أبو_سلطان_النموذجية 🏫",
+    "#الهيكل_التنظيمي",
+    "#التطوير_التعليمي",
+    "#الجودة_والتميز",
+    "#التعليم_المصري 🇪🇬",
+    "#فريق_العمل_المدرسي 🤝"
+   ],
+   "images": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcxxCGyeVhliFkfvnngPBl4PtYqhuLU4v2lPUxZLAMmDsmvy8ZKLcVyHiw3k7pnOS7rIGKRb0oLH7tndcmItlfj751xqZkBjOtcDbuehVq0wuEmcbRp3lN9qYUN5JbrDtiV62ZlvHPqAvATH9bkzavgpY_U1YN5FXuK40r5i5Z11oYRKwl-jc1S3RsnauB/s320/1794675469748.jpg"
+   ],
+   "source": "blogger",
+   "url": "https://abosultann2026.blogspot.com/2026/11/blog-post_695.html",
+   "id": "n25"
+  }
+ ]
+}
