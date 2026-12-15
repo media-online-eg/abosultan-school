@@ -112,8 +112,7 @@
       { t: "الأخبار", href: "#news", icon: "news", n: news, unit: "خبرًا" },
       { t: "نتائج الامتحانات", href: "#results", icon: "results", n: 0, unit: "لم تُنشر بعد" },
       { t: "لوحة الشرف", href: "#honors", icon: "honors", n: honors, unit: "مكرمًا" },
-      { t: "تواصل معنا", href: "#contact", icon: "contact", n: null, unit: "العنوان والهاتف" },
-      { t: "فريق الجودة", href: "#quality", icon: "quality", n: qfiles, unit: "ملفًا" }
+      { t: "تواصل معنا", href: "#contact", icon: "contact", n: null, unit: "العنوان والهاتف" }
     ];
     host.innerHTML = "";
     items.forEach(function (it) {
