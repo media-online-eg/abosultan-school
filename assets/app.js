@@ -84,6 +84,56 @@
     run(); run(); // duplicate for a seamless loop
   }
 
+  var SEC_ICONS = {
+    news:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 5h11v14H4z"/><path d="M15 8h4v9a2 2 0 0 1-2 2h-2z"/><path d="M7 8h5M7 11h5M7 14h5"/></svg>',
+    act:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l2.2 5.1 5.5.5-4.2 3.7 1.3 5.4L12 14.8 7.2 17.7l1.3-5.4L4.3 8.6l5.5-.5L12 3z"/></svg>',
+    stages:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>',
+    honors:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5L7 21l5-2.5L17 21l-1.5-7.5"/></svg>',
+    quality:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 7h6l2 2h10v10H3z"/><path d="M3 7V5h5l2 2"/></svg>',
+    results:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M7 3h10v18H7z"/><path d="M9.5 8h5M9.5 12h5M9.5 16h3"/></svg>',
+    about:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><circle cx="12" cy="8" r="0.8" fill="currentColor" stroke="none"/></svg>',
+    contact:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>'
+  };
+
+  function renderSections(data) {
+    var host = document.getElementById("secGrid");
+    if (!host) return;
+    var news = (data.news || []).length;
+    var acts = (data.activities || []).length;
+    var stages = (data.stages || []).length;
+    var honors = ((getPath(data, "honors.teachers") || []).length + (getPath(data, "honors.students") || []).length);
+    var qfiles = (getPath(data, "quality.files") || []).length;
+    var items = [
+      { t: "الأخبار", href: "#news", icon: "news", n: news, unit: news === 1 ? "خبر" : "خبرًا" },
+      { t: "الأنشطة والفعاليات", href: "#act", icon: "act", n: acts, unit: acts === 1 ? "فعالية" : "فعالية" },
+      { t: "المراحل الدراسية", href: "#stages", icon: "stages", n: stages, unit: "مرحلة" },
+      { t: "لوحة الشرف", href: "#honors", icon: "honors", n: honors, unit: "مكرمًا" },
+      { t: "ملفات الجودة", href: "#quality", icon: "quality", n: qfiles, unit: "ملفًا" },
+      { t: "نتائج الامتحانات", href: "#results", icon: "results", n: 0, unit: "لم تُنشر بعد" },
+      { t: "عن المدرسة", href: "#about", icon: "about", n: null, unit: "الرؤية والرسالة والبطاقة" },
+      { t: "تواصل معنا", href: "#contact", icon: "contact", n: null, unit: "العنوان والهاتف" }
+    ];
+    host.innerHTML = "";
+    items.forEach(function (it) {
+      var a = el("a", "sec-card");
+      a.href = it.href;
+      var ic = el("div", "ic");
+      ic.innerHTML = SEC_ICONS[it.icon] || "";
+      a.appendChild(ic);
+      a.appendChild(el("h3", null, it.t));
+      var cnt = el("div", "cnt");
+      if (it.n === null) {
+        cnt.textContent = it.unit;
+      } else if (it.n === 0) {
+        cnt.textContent = it.unit;
+      } else {
+        cnt.innerHTML = "<b>" + arDigits(it.n) + "</b> " + it.unit;
+      }
+      a.appendChild(cnt);
+      host.appendChild(a);
+    });
+  }
+
   function renderLists(data) {
     var home = document.getElementById("homeNews");
     if (home) {
@@ -333,6 +383,7 @@
     applyText(data);
     renderTicker(data);
     renderLists(data);
+    renderSections(data);
     wireForms(data);
     wirePWA();
     wireNav();
