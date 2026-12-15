@@ -101,7 +101,7 @@ a:hover{color:var(--brass)}
 .hero{position:relative;background:var(--navy);border-bottom:1px solid var(--line);overflow:hidden;isolation:isolate}
 .hero:before{
   content:"";position:absolute;inset:0;z-index:-2;
-  background-image:url("assets/hero-school.jpg");
+  background-image:url("hero-school.jpg");
   background-size:cover;background-position:center 34%;background-repeat:no-repeat
 }
 .hero:after{
