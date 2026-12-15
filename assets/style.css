@@ -316,3 +316,12 @@ img.thumb-sm{width:76px;height:56px;object-fit:cover;border:1px solid var(--line
   .article h2{font-size:25px}
 }
 @media print{.nav,.ticker,.head-actions,footer.site-foot{display:none}}
+
+/* ===== دخول فريق الجودة (آخر الصفحة) ===== */
+.quality-entry{background:var(--navy);color:#f3ede1;padding:54px 0 58px;text-align:center;border-top:3px solid var(--brass)}
+.quality-entry .kicker{display:inline-block;color:#e8d6a8;font-size:13px;letter-spacing:.14em;margin-bottom:8px}
+.quality-entry h2{font-family:var(--serif);font-size:30px;line-height:1.4;margin:0 0 10px;color:#fff}
+.quality-entry p{color:#cfd8de;max-width:620px;margin:0 auto 22px;font-size:15.5px}
+.quality-entry .btn.brass{background:var(--brass);border-color:var(--brass);color:#fff}
+.quality-entry .btn.brass:hover{background:#96722f;border-color:#96722f}
+@media (max-width:640px){ .quality-entry{padding:40px 0 44px} .quality-entry h2{font-size:24px} }
