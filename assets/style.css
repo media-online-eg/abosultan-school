@@ -69,8 +69,9 @@ a:hover{color:var(--brass)}
 
 /* ===== nav ===== */
 .nav{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40;box-shadow:0 1px 0 rgba(21,48,63,.03)}
-.nav .wrap{display:flex;justify-content:center;gap:0;overflow-x:auto;padding:0 8px;scrollbar-width:none}
-.nav::-webkit-scrollbar{display:none}
+.nav .wrap{display:flex;justify-content:center;gap:0;padding:0 8px}
+.nav-list{display:flex;justify-content:center;flex-wrap:wrap}
+.nav-toggle{display:none}
 .nav a{
   color:var(--ink-soft);font-size:15px;font-weight:500;letter-spacing:.02em;
   padding:16px 15px;white-space:nowrap;border-bottom:2px solid transparent;border-radius:0;
@@ -85,7 +86,9 @@ a:hover{color:var(--brass)}
   background:var(--navy);color:#f2ece0;font-size:13px;font-weight:600;letter-spacing:.1em;
   display:flex;align-items:center;padding:0 20px;white-space:nowrap;flex:0 0 auto
 }
-.ticker-view{overflow:hidden;flex:1;display:flex;align-items:center}
+.ticker-view{overflow:hidden;flex:1;display:flex;align-items:center;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 34px,#000 calc(100% - 34px),transparent 100%);
+  mask-image:linear-gradient(to right,transparent 0,#000 34px,#000 calc(100% - 34px),transparent 100%)}
 .ticker-track{display:flex;gap:56px;white-space:nowrap;padding:11px 0;width:max-content;animation:scroll-rtl 80s linear infinite}
 .ticker:hover .ticker-track{animation-play-state:paused}
 .ticker-track a{color:var(--ink-soft);font-size:14.5px;border:0;text-decoration:none}
@@ -252,6 +255,22 @@ img.thumb-sm{width:76px;height:56px;object-fit:cover;border:1px solid var(--line
 @media (max-width:900px){
   .welcome{grid-template-columns:1fr;gap:28px}
 }
+@media (max-width:760px){
+  .nav .wrap{padding:0}
+  .nav-toggle{
+    display:flex;align-items:center;gap:10px;width:100%;justify-content:center;
+    background:var(--paper);border:0;border-bottom:1px solid var(--line);
+    font:inherit;font-size:15px;font-weight:600;color:var(--navy);padding:14px 18px;cursor:pointer
+  }
+  .nav-toggle .bars{display:inline-flex;flex-direction:column;gap:3px}
+  .nav-toggle .bars i{display:block;width:18px;height:2px;background:var(--brass)}
+  .nav-list{display:none;flex-direction:column;align-items:stretch;width:100%}
+  .nav.open .nav-list{display:flex}
+  .nav.open .nav-toggle{border-bottom:1px solid var(--line-2)}
+  .nav a{padding:13px 20px;border-bottom:1px solid var(--line);border-inline-start:3px solid transparent}
+  .nav a[aria-current="page"]{border-bottom-color:var(--line);border-inline-start-color:var(--brass);background:var(--sand)}
+  .nav a:last-child{border-bottom:0}
+}
 @media (max-width:640px){
   body{font-size:17px}
   .head-inner{padding:24px 20px 18px}
@@ -267,6 +286,5 @@ img.thumb-sm{width:76px;height:56px;object-fit:cover;border:1px solid var(--line
   .fact b{font-size:28px}
   .article{padding:22px}
   .article h2{font-size:25px}
-  .nav .wrap{justify-content:flex-start}
 }
 @media print{.nav,.ticker,.head-actions,footer.site-foot{display:none}}
