@@ -153,8 +153,10 @@
     if (card) {
       card.innerHTML = "";
       (getPath(data, "school.card") || []).forEach(function (r) {
-        card.appendChild(el("dt", null, r.k));
-        card.appendChild(el("dd", null, r.v));
+        var row = el("div", "kv-row");
+        row.appendChild(el("dt", null, r.k));
+        row.appendChild(el("dd", null, r.v));
+        card.appendChild(row);
       });
     }
     var leaders = document.getElementById("leaders");
@@ -251,10 +253,10 @@
       });
       art.appendChild(ph);
     }
-    if (item.url && item.source === "blogger") {
+    if (item.url) {
       var p2 = el("p");
       p2.style.marginTop = "24px";
-      var a = el("a", null, "الخبر الأصلي على مدونة المدرسة");
+      var a = el("a", null, item.source === "blogger" ? "الخبر الأصلي على مدونة المدرسة" : (item.linkText || "الموقع الرسمي"));
       a.href = item.url; a.target = "_blank"; a.rel = "noopener";
       p2.appendChild(a);
       art.appendChild(p2);
