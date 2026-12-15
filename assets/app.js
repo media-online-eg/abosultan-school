@@ -281,6 +281,23 @@
     }
   }
 
+  /* ===== mobile nav ===== */
+  function wireNav() {
+    var nav = document.getElementById("siteNav");
+    var btn = document.getElementById("navToggle");
+    if (!nav || !btn) return;
+    btn.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    nav.addEventListener("click", function (e) {
+      if (e.target.tagName === "A" && nav.classList.contains("open")) {
+        nav.classList.remove("open");
+        btn.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
   /* ===== PWA ===== */
   function wirePWA() {
     if ("serviceWorker" in navigator) {
@@ -318,6 +335,7 @@
     renderLists(data);
     wireForms(data);
     wirePWA();
+    wireNav();
     window.addEventListener("hashchange", function () { route(data); });
     route(data);
   }
