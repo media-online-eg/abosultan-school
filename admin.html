@@ -16,7 +16,7 @@
 
 <header class="admin-head">
   <div class="wrap">
-    <h1>لوحة تحكم موقع المدرسة</h1>
+    <h1>لوحة تحكم موقع المدرسة</h1><span class="prev-tag">نسخة معاينة</span>
     <span class="spacer"></span>
     <a class="btn line small" href="index.html" style="color:#fff;border-color:#c9a86a">عرض الموقع</a>
     <button class="btn small" id="logoutBtn" hidden>خروج</button>
@@ -40,8 +40,9 @@
   <!-- التطبيق -->
   <section id="app" hidden>
     <div class="preview-banner">
-      وضع المعاينة: التعديلات تُحفظ على هذا الجهاز فقط، وتظهر في الموقع على نفس المتصفح.
-      لما يتم ربط الموقع بالنشر الحقيقي، نفس الأزرار هتكتب على الموقع وعلى بلوجر.
+      <strong>وضع معاينة — مفيش نشر حقيقي.</strong>
+      اللي بتحفظه هنا بيتخزن على المتصفح ده بس، ومش بيتبعت للموقع ولا لبلوجر.
+      بعد ربط النشر، نفس الأزرار هتكتب على الموقع وعلى بلوجر.
     </div>
 
     <div class="tabs" role="tablist">
@@ -57,7 +58,7 @@
       <form id="newsForm" class="grid" style="gap:14px">
         <input type="hidden" id="nId">
         <div class="field"><label for="nTitle">عنوان الخبر</label><input id="nTitle" required></div>
-        <div class="field"><label for="nDate">التاريخ</label><input id="nDate" type="date"></div>
+        <div class="field"><label for="nDate">التاريخ (يوم/شهر/سنة)</label><input id="nDate" type="text" inputmode="numeric" placeholder="15/12/2026" autocomplete="off"><span class="hint">اكتبه بالشكل ده: 15/12/2026 — أو ١٥/١٢/٢٠٢٦</span></div>
         <div class="field"><label for="nBody">نص الخبر (كل فقرة في سطر منفصل)</label><textarea id="nBody"></textarea></div>
         <div class="field"><label for="nImg">رابط صورة (اختياري)</label><input id="nImg" placeholder="https://..."></div>
         <div class="admin-actions">
