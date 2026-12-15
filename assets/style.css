@@ -39,7 +39,7 @@ a:hover{color:var(--brass)}
 
 /* ===== cover (from the school blog) ===== */
 .cover{background:var(--navy);line-height:0;border-bottom:1px solid var(--line)}
-.cover img{width:100%;height:auto;display:block;max-height:360px;object-fit:cover;object-position:center}
+.cover img{width:100%;height:auto;display:block}
 
 /* ===== header ===== */
 .site-head{background:var(--paper);border-bottom:1px solid var(--line)}
