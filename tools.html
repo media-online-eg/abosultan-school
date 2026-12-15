@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>try{var a=JSON.parse(localStorage.getItem('abosultan_a11y_v1')||'{}');var r=document.documentElement;if(a.fs)r.setAttribute('data-a11y-fs',String(a.fs));if(a.space)r.setAttribute('data-a11y-space','1');if(a.contrast)r.setAttribute('data-a11y-contrast','1');if(a.calm)r.setAttribute('data-a11y-calm','1');}catch(e){}</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أداة المعلم — كشف الدرجات | مدرسة أبو سلطان النموذجية المشتركة</title>
+<meta name="description" content="أداة مجانية للمعلم: ارفع ملف درجات Excel أو CSV واحصل على كشف منظم جاهز للطباعة.">
+<link rel="icon" href="icons/favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=17">
+<link rel="stylesheet" href="assets/tools.css?v=2">
+<link rel="stylesheet" href="assets/a11y.css?v=6">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html">
+      <img class="mark" src="icons/school-logo.png" alt="شعار مدرسة أبو سلطان النموذجية المشتركة" width="56" height="56">
+      <span class="bt">
+        <span class="t1">مدرسة أبو سلطان النموذجية المشتركة</span>
+        <span class="t2">رياض أطفال وابتدائي — إدارة فايد التعليمية، الإسماعيلية</span>
+      </span>
+    </a>
+    <div class="soc"><a class="btn line small" href="index.html">عودة إلى الموقع</a></div>
+  </div>
+</header>
+
+<main id="main">
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">خدمة مجانية للمعلمين</span>
+      <h1>أداة المعلم — كشف الدرجات</h1>
+      <p>ارفع ملف درجات الفصل (Excel أو CSV)، والأداة ترتّب الكشف: الأولاد أولًا ثم البنات، كلٌّ أبجديًا، مع مجموع الترمين. كل شيء يتم على جهازك، ولا يُرفع أي ملف إلى أي سيرفر.</p>
+    </div>
+
+    <ol class="tool-steps">
+      <li><b>١</b> اختر ملف الدرجات</li>
+      <li><b>٢</b> راجع الأعمدة والمسمّى</li>
+      <li><b>٣</b> اطبع الكشف أو نزّله</li>
+    </ol>
+
+    <div class="card tool-card">
+      <div class="tool-row">
+        <label class="tool-field">
+          <span>ملف الدرجات (xlsx / xls / csv)</span>
+          <input id="fileInput" type="file" accept=".xlsx,.xls,.csv,text/csv">
+        </label>
+        <label class="tool-field">
+          <span>الصف / الفصل</span>
+          <input id="className" type="text" placeholder="مثال: الصف الثالث الابتدائي — أ">
+        </label>
+      </div>
+      <div class="tool-row">
+        <label class="tool-field">
+          <span>اسم المادة</span>
+          <input id="subject" type="text" placeholder="مثال: اللغة العربية">
+        </label>
+        <label class="tool-field">
+          <span>العام الدراسي</span>
+          <input id="year" type="text" value="٢٠٢٦ / ٢٠٢٧">
+        </label>
+      </div>
+      <p id="status" class="tool-status" role="status" aria-live="polite">لم يتم اختيار ملف بعد.</p>
+    </div>
+
+    <div id="mapBox" class="card tool-card" hidden>
+      <h2 class="tool-h2">مطابقة الأعمدة</h2>
+      <p class="hint">اختر من ملفك العمود المقابل لكل خانة. الأداة تحاول تخمينها تلقائيًا.</p>
+      <div class="map-grid" id="mapGrid"></div>
+      <div class="tool-actions">
+        <button class="btn brass" id="buildBtn" type="button">أنشئ الكشف</button>
+      </div>
+    </div>
+
+    <div id="sheetBox" class="card tool-card" hidden>
+      <h2 class="tool-h2">ورقة العمل</h2>
+      <p class="hint">الملف فيه أكثر من ورقة. اختر الورقة المطلوبة، وكرّر لكل فصل.</p>
+      <select id="sheetSelect"></select>
+    </div>
+
+    <div class="tool-actions" id="printBox" hidden>
+      <button class="btn brass" id="printBtn" type="button">طباعة الكشف</button>
+      <button class="btn line" id="csvBtn" type="button">تنزيل CSV</button>
+      <button class="btn line" id="resetBtn" type="button">ملف آخر</button>
+    </div>
+
+    <div id="sheetOut" class="sheet-wrap" hidden></div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>© <span id="yearFoot">٢٠٢٦</span> مدرسة أبو سلطان النموذجية المشتركة — إدارة فايد التعليمية.</p>
+    <p>إعداد وتطوير: <a href="https://www.facebook.com/ashraf2017" target="_blank" rel="noopener">أشرف الطاهر</a></p>
+  </div>
+</footer>
+<script src="assets/xlsx.full.min.js"></script>
+<script src="assets/tools.js?v=2"></script>
+<script src="assets/a11y.js?v=5"></script>
+</body>
+</html>
